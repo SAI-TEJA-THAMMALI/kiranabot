@@ -1,0 +1,234 @@
+{
+    "section": {
+        "id": "CGST_S16",
+        "parent_id": null,
+        "type": "SECTION",
+        "identifier": "16",
+        "text": "Section 16. Eligibility and conditions for taking input tax credit.",
+        "source_pages": [
+            47
+        ]
+    },
+    "nodes": [
+        {
+            "id": "CGST_S16",
+            "parent_id": null,
+            "type": "SECTION",
+            "identifier": "16",
+            "text": "Section 16. Eligibility and conditions for taking input tax credit.",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_1",
+            "parent_id": "CGST_S16",
+            "type": "SUBSECTION",
+            "identifier": "(1)",
+            "text": "Every registered person shall, subject to such conditions and restrictions as may be prescribed and in the manner specified in section 49, be entitled to take credit of input tax charged on any supply of goods or services or both to him which are used or intended to be used in the course or furtherance of his business and the said amount shall be credited to the electronic credit ledger of such person.",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2",
+            "parent_id": "CGST_S16",
+            "type": "SUBSECTION",
+            "identifier": "(2)",
+            "text": "Notwithstanding anything contained in this section, no registered person shall be entitled to the credit of any input tax in respect of any supply of goods or services or both to him unless,-",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_1",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "CLAUSE",
+            "identifier": "(a)",
+            "text": "he is in possession of a tax invoice or debit note issued by a supplier registered under this Act, or such other tax paying documents as may be prescribed;",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_2",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "CLAUSE",
+            "identifier": "(aa)",
+            "text": "the details of the invoice or debit note referred to in clause (a) has been furnished by the supplier in the statement of outward supplies and such details have been communicated to the recipient of such invoice or debit note in the manner specified under section 37;]",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_3",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "CLAUSE",
+            "identifier": "(b)",
+            "text": "he has received the goods or services or both.",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_3_EXPLANATION_1",
+            "parent_id": "CGST_S16_SUBSECTION_2_CLAUSE_3",
+            "type": "EXPLANATION",
+            "identifier": "Explanation",
+            "text": "For the purposes of this clause, it shall be deemed that the registered person has received the goods or, as the case may be, services-",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_3_EXPLANATION_1_SUBCLAUSE_1",
+            "parent_id": "CGST_S16_SUBSECTION_2_CLAUSE_3_EXPLANATION_1",
+            "type": "SUBCLAUSE",
+            "identifier": "(i)",
+            "text": "where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_3_EXPLANATION_1_SUBCLAUSE_2",
+            "parent_id": "CGST_S16_SUBSECTION_2_CLAUSE_3_EXPLANATION_1",
+            "type": "SUBCLAUSE",
+            "identifier": "(ii)",
+            "text": "where the services are provided by the supplier to any person on the direction of and on account of such registered person;]",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_4",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "CLAUSE",
+            "identifier": "(ba)",
+            "text": "the details of input tax credit in respect of the said supply communicated to such registered person under section 38 has not been restricted;]",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_5",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "CLAUSE",
+            "identifier": "(c)",
+            "text": "subject to the provisions of 4[section 41 5[***]], the tax charged in respect of such supply has been actually paid to the Government, either in cash or through utilisation of input tax credit admissible in respect of the said supply; and",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_CLAUSE_6",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "CLAUSE",
+            "identifier": "(d)",
+            "text": "he has furnished the return under section 39:",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_PROVISO_1",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "text": "where the goods against an invoice are received in lots or instalments, the registered person shall be entitled to take credit upon receipt of the last lot or instalment:",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_PROVISO_2",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "PROVISO",
+            "identifier": "Provided further that",
+            "text": "where a recipient fails to pay to the supplier of goods or services or both, other than the supplies on which tax is payable on reverse charge basis, the amount towards the value of supply along with tax payable thereon within a period of one hundred and eighty days from the date of issue of invoice by the supplier, an amount equal to the input tax credit availed by the recipient shall be 6[paid by him along with interest payable under section 50], in such manner as may be prescribed:",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_2_PROVISO_3",
+            "parent_id": "CGST_S16_SUBSECTION_2",
+            "type": "PROVISO",
+            "identifier": "Provided also that",
+            "text": "the recipient shall be entitled to avail of the credit of input tax on payment made by him 7[to the supplier] of the amount towards the value of supply of goods or services or both along with tax payable thereon.",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_3",
+            "parent_id": "CGST_S16",
+            "type": "SUBSECTION",
+            "identifier": "(3)",
+            "text": "Where the registered person has claimed depreciation on the tax component of the cost of capital goods and plant and machinery under the provisions of the Income tax Act, 1961 (43 of 1961), the input tax credit on the said tax component shall not be allowed.",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_4",
+            "parent_id": "CGST_S16",
+            "type": "SUBSECTION",
+            "identifier": "(4)",
+            "text": "A registered person shall not be entitled to take input tax credit in respect of any invoice or debit note for supply of goods or services or both after the 8[thirtieth day of November] following the end of financial year to which such invoice or 9[****] debit note pertains or furnishing of the relevant annual return, whichever is earlier.",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_4_PROVISO_4",
+            "parent_id": "CGST_S16_SUBSECTION_4",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "text": "the registered person shall be entitled to take input tax credit after the due date of furnishing of the return under section 39 for the month of September, 2018 till the due date of furnishing of the return under the said section for the month of March, 2019 in respect of any invoice or invoice relating to such debit note for supply of goods or services or both made during the financial year 2017-18, the details of which have been uploaded by the supplier under sub- section (1) of section 37 till the due date for furnishing the details under sub-section (1) of said section for the month of March, 2019.]",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_5",
+            "parent_id": "CGST_S16",
+            "type": "SUBSECTION",
+            "identifier": "(5)",
+            "text": "Notwithstanding anything contained in sub-section (4), in respect of an invoice or debit note for supply of goods or services or both pertaining to the Financial Years 2017- 18, 2018-19, 2019- 20 and 2020-21, the registered person shall be entitled to take input tax credit in any return under section 39 which is filed upto the thirtieth day of November, 2021.",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_6",
+            "parent_id": "CGST_S16",
+            "type": "SUBSECTION",
+            "identifier": "(6)",
+            "text": "Where registration of a registered person is cancelled under section 29 and subsequently the cancellation of registration is revoked by any order, either under section 30 or pursuant to any order made by the Appellate Authority or the Appellate Tribunal or court and where availment of input tax credit in respect of an invoice or debit note was not restricted under sub-section (4) on the date of order of cancellation of registration, the said person shall be entitled to take the input tax credit in respect of such invoice or debit note for supply of goods or services or both, in a return under section 39,––",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_6_SUBCLAUSE_3",
+            "parent_id": "CGST_S16_SUBSECTION_6",
+            "type": "SUBCLAUSE",
+            "identifier": "(i)",
+            "text": "filed upto thirtieth day of November following the financial year to which such invoice or debit note pertains or furnishing of the relevant annual return, whichever is earlier; or",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "CGST_S16_SUBSECTION_6_SUBCLAUSE_4",
+            "parent_id": "CGST_S16_SUBSECTION_6",
+            "type": "SUBCLAUSE",
+            "identifier": "(ii)",
+            "text": "for the period from the date of cancellation of registration or the effective date of cancellation of registration, as the case may be, till the date of order of revocation of cancellation of registration, where such return is filed within thirty days from the date of order of revocation of cancellation of registration, whichever is later.]",
+            "source_pages": [
+                49
+            ]
+        }
+    ]
+}
