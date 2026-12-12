@@ -1,8 +1,9 @@
 from pathlib import Path
-from pdf_extractor import extract_pages
+import fitz
+
+from extractors.pdf_extractor import extract_pages
 
 BASE_DIR = Path(__file__).resolve().parents[2]
-print(BASE_DIR)
 
 pdf_path = (
     BASE_DIR
@@ -14,13 +15,16 @@ output_path = (
     BASE_DIR
     / "backend"
     / "ingestion"
-    / "extracted_section_16.txt"
+    / "extracted_act.txt"
 )
+
+with fitz.open(pdf_path) as document:
+    total_pages = len(document)
 
 pages = extract_pages(
     pdf_path,
-    start_page=47,
-    end_page=54,
+    start_page=1,
+    end_page=total_pages,
     output_format="text"
 )
 
@@ -35,5 +39,6 @@ with open(output_path, "w", encoding="utf-8") as file:
 
         file.write(page["content"])
 
-print(f"Extracted {len(pages)} pages")
-print(f"Saved to: {output_path}")
+print("Extraction completed")
+print("Total pages:", len(pages))
+print("Output:", output_path)
