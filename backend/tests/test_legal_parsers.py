@@ -50,6 +50,19 @@ def test_legal_parser_recognizes_section_headings_and_ignores_references():
     assert get_section(parsed, "16A") is parsed["sections"][0]
 
 
+def test_legal_parser_does_not_infer_title_from_provision_prose():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 47,
+            "main_content": [
+                "capital goods and plant machinery under the Income tax Act, 1961.",
+                "Section 16. Eligibility and conditions.",
+            ],
+        }
+    ])
+    assert parsed["document_title"] is None
+
+
 def test_legal_parser_supports_multiple_sections_and_configurable_rule_headings():
     parsed = parse_legal_document([
         {
@@ -93,6 +106,133 @@ def test_amendment_notes_are_extracted_and_associated_by_reference():
     assert parsed["unclassified_amendment_blocks"] == [
         {"text": "Unclassified footnote", "source_page": 47}
     ]
+
+
+def test_legal_parser_attaches_classified_metadata_without_changing_text():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 47,
+            "main_content": [
+                "Section 16. Eligibility and conditions.",
+                "12 [Substituted provision text",
+            ],
+            "amendment_notes": [
+                "12 Substituted vide The Finance Act, 2023, notified through "
+                "Notification No. 28/2023 - CT dated 31.07.2023.",
+            ],
+        }
+    ], document_id="CGST_ACT_2017")
+
+    section = parsed["sections"][0]
+    note = section["amendment_notes"][0]
+    assert section["provision_id"] == "CGST_ACT_2017_S16"
+    assert section["content"][1]["text"] == "12 [Substituted provision text"
+    assert section["source_pages"] == [47]
+    assert note["reference"] == "12"
+    assert note["operation"] == "SUBSTITUTE"
+    assert note["amending_document"] == "Finance Act, 2023"
+    assert note["raw_text"].startswith("12 Substituted vide")
+    assert note["source_pages"] == [47]
+
+
+def test_provision_supports_multiple_references_and_keeps_unmatched_ones():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 10,
+            "main_content": ["Section 1. Title.", "12 [Text] and 125 [More text]"],
+            "amendment_notes": ["12 Inserted vide Finance Act, 2023."],
+        }
+    ])
+    section = parsed["sections"][0]
+    assert section["amendment_references"] == ["12", "125"]
+    assert [note["reference"] for note in section["amendment_notes"]] == ["12"]
+    assert parsed["validation"]["unmatched_references"] == ["125"]
+    assert any("125" in warning for warning in parsed["validation"]["warnings"])
+
+
+def test_notes_without_provision_references_are_reported():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 10,
+            "main_content": ["Section 1. No markers here."],
+            "amendment_notes": ["12 Inserted vide Finance Act, 2023."],
+        }
+    ], document_id="TEST")
+    assert parsed["sections"][0]["amendment_notes"] == []
+    assert parsed["validation"]["unreferenced_records"] == ["TEST_NOTE_12"]
+
+
+def test_duplicate_footnote_references_are_preserved_and_flagged():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 10,
+            "main_content": ["Section 1. Title.", "12 [Text]"],
+            "amendment_notes": [
+                "12 Inserted vide Finance Act, 2023.",
+                "12 Substituted vide Notification No. 10/2024.",
+            ],
+        }
+    ], document_id="TEST")
+    notes = parsed["sections"][0]["amendment_notes"]
+    assert len(notes) == 2
+    assert len({note["record_id"] for note in notes}) == 2
+    assert parsed["validation"]["duplicate_references"] == 1
+
+
+def test_metadata_validation_warns_unknown_operation_missing_document_and_pages():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 10,
+            "main_content": ["Section 1. Title.", "12 [Text]"],
+            "amendment_notes": ["12 Modified under relevant provisions."],
+        }
+    ])
+    record = parsed["sections"][0]["amendment_notes"][0]
+    assert record["operation"] == "UNKNOWN"
+    assert record["amending_document"] is None
+    assert record["source_pages"] == [10]
+    assert any("UNKNOWN" in warning or "could not be classified" in warning
+               for warning in parsed["validation"]["warnings"])
+
+
+def test_provisions_only_associate_their_own_notes_and_keep_page_provenance():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 10,
+            "main_content": ["Section 1. First.", "12 [Text]"],
+            "amendment_notes": ["12 Inserted vide Finance Act, 2023."],
+        },
+        {
+            "physical_page": 11,
+            "main_content": ["Section 2. Second.", "13 [Text]"],
+            "amendment_notes": ["13 Omitted vide Notification No. 10/2024."],
+        },
+    ], document_id="TEST")
+    first, second = parsed["sections"]
+    assert first["amendment_references"] == ["12"]
+    assert [note["reference"] for note in first["amendment_notes"]] == ["12"]
+    assert second["amendment_references"] == ["13"]
+    assert [note["reference"] for note in second["amendment_notes"]] == ["13"]
+    assert first["source_pages"] == [10]
+    assert second["source_pages"] == [11]
+
+
+def test_hierarchy_parser_carries_provision_id_and_amendment_metadata():
+    parsed = parse_legal_document([
+        {
+            "physical_page": 47,
+            "main_content": ["Section 16. Eligibility.", "12 [(1) Text"],
+            "amendment_notes": ["12 Inserted vide Finance Act, 2023."],
+        }
+    ], document_id="CGST_ACT_2017")
+    hierarchy = parse_document_hierarchy(parsed)
+    section_node = next(
+        node for node in hierarchy["sections"]
+        if node["type"] == "SECTION"
+    )
+    assert section_node["provision_id"] == "CGST_ACT_2017_S16"
+    assert section_node["amendment_notes"][0]["operation"] == "INSERT"
+    assert hierarchy["amendment_validation"]["unmatched_references"] == []
 
 
 def test_actual_extracted_section_16_classifies_roman_subclauses():

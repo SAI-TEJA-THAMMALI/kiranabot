@@ -152,6 +152,8 @@ def parse_section_hierarchy(
         _node_pages(section_data),
     )
     root["title"] = title
+    # Carry the parser's stable provision identity alongside the graph node ID.
+    root["provision_id"] = section_data.get("provision_id", root_id)
     root["amendment_references"] = list(
         section_data.get("amendment_references", [])
     )
@@ -583,6 +585,17 @@ def parse_document_hierarchy(document_data: Dict[str, Any]) -> Dict[str, Any]:
         amendment_notes=all_notes,
         unclassified_text=unclassified_text,
     )
+    amendment_validation = document_data.get("validation", {})
+    existing_warning_messages = {
+        warning.get("message")
+        for warning in validation["warnings"]
+    }
+    for message in amendment_validation.get("warnings", []):
+        if message not in existing_warning_messages:
+            validation["warnings"].append({
+                "code": "AMENDMENT_VALIDATION",
+                "message": message,
+            })
     return {
         "document_id": document_id,
         "sections": parsed_sections,
@@ -590,6 +603,7 @@ def parse_document_hierarchy(document_data: Dict[str, Any]) -> Dict[str, Any]:
         "relationships": all_relationships,
         "unclassified_text": unclassified_text,
         "validation": validation,
+        "amendment_validation": amendment_validation,
     }
 import json
 from pathlib import Path
