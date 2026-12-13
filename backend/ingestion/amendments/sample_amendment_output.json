@@ -1,0 +1,33 @@
+{
+  "source_document_id": "CGST_ACT_2017",
+  "records": [
+    {
+      "record_id": "CGST_ACT_2017_NOTE_12",
+      "reference": "12",
+      "source_document_id": "CGST_ACT_2017",
+      "raw_text": "12 Inserted vide Finance Act, 2023",
+      "normalized_text": "Inserted vide Finance Act, 2023",
+      "operation": "INSERT",
+      "amending_document": "Finance Act, 2023",
+      "target_provision_id": null,
+      "effective_from": null,
+      "effective_date_source_text": null,
+      "source_pages": [47],
+      "source_blocks": [],
+      "extraction_confidence": null,
+      "review_status": "PENDING",
+      "warnings": []
+    }
+  ],
+  "unclassified_blocks": [],
+  "validation": {
+    "total_notes": 1,
+    "classified": 1,
+    "unclassified": 0,
+    "unclassified_blocks": 0,
+    "unknown_operations": 0,
+    "duplicate_references": 0,
+    "duplicate_associations": 0,
+    "warnings": []
+  }
+}

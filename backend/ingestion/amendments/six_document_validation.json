@@ -1,0 +1,235 @@
+{
+  "source_pdf": "data\\GST Act(s) and Rule(s)-Bare Law.pdf",
+  "scope": "Six bookmark-delimited GST Acts and Rules in the consolidated PDF",
+  "sections_16_17_before_after": {
+    "note_14_before": {
+      "source_pages": [
+        49
+      ],
+      "effective_from": null,
+      "text_ended_at": "notified through Notification"
+    },
+    "note_14_after": {
+      "source_pages": [
+        49,
+        50
+      ],
+      "effective_from": "2019-02-01",
+      "continuation_included": true
+    },
+    "note_4": {
+      "operation": "UNKNOWN",
+      "review_status": "PENDING",
+      "raw_text_preserved": true
+    }
+  },
+  "documents": [
+    {
+      "document_id": "2_CGST_ACT_FINAL",
+      "document_title": "2-CGST Act-Final",
+      "provision_type": "SECTION",
+      "physical_page_range": [
+        20,
+        183
+      ],
+      "toc_provisions": 190,
+      "provisions_extracted": 170,
+      "provision_coverage_percent": 89.47,
+      "amendment_notes_extracted": 337,
+      "amendment_references": 342,
+      "matched_references": 342,
+      "unmatched_references": 0,
+      "unmatched_reference_values": [],
+      "unreferenced_amendment_notes": 3,
+      "unreferenced_record_ids": [
+        "2_CGST_ACT_FINAL_NOTE_1975",
+        "2_CGST_ACT_FINAL_NOTE_81",
+        "2_CGST_ACT_FINAL_NOTE_2020"
+      ],
+      "duplicate_associations": 0,
+      "unknown_amendment_classifications": 14,
+      "notes_with_explicit_effective_dates": 266,
+      "notes_with_missing_or_uncertain_continuation": 1,
+      "incomplete_note_record_ids": [
+        "2_CGST_ACT_FINAL_NOTE_31"
+      ],
+      "unclassified_content_blocks": 61,
+      "unclassified_amendment_blocks": 43,
+      "unclassified_page_boundary_continuation_blocks": 43
+    },
+    {
+      "document_id": "4_CGST_RULES",
+      "document_title": "4-CGST Rules",
+      "provision_type": "RULE",
+      "physical_page_range": [
+        184,
+        363
+      ],
+      "toc_provisions": 211,
+      "provisions_extracted": 171,
+      "provision_coverage_percent": 81.04,
+      "amendment_notes_extracted": 533,
+      "amendment_references": 537,
+      "matched_references": 535,
+      "unmatched_references": 2,
+      "unmatched_reference_values": [
+        "81",
+        "82"
+      ],
+      "unreferenced_amendment_notes": 3,
+      "unreferenced_record_ids": [
+        "4_CGST_RULES_NOTE_2021",
+        "4_CGST_RULES_NOTE_05",
+        "4_CGST_RULES_NOTE_03"
+      ],
+      "duplicate_associations": 0,
+      "unknown_amendment_classifications": 53,
+      "notes_with_explicit_effective_dates": 247,
+      "notes_with_missing_or_uncertain_continuation": 7,
+      "incomplete_note_record_ids": [
+        "4_CGST_RULES_NOTE_10_6",
+        "4_CGST_RULES_NOTE_15_9",
+        "4_CGST_RULES_NOTE_1_18",
+        "4_CGST_RULES_NOTE_2021",
+        "4_CGST_RULES_NOTE_26",
+        "4_CGST_RULES_NOTE_51_3",
+        "4_CGST_RULES_NOTE_56_4"
+      ],
+      "unclassified_content_blocks": 35,
+      "unclassified_amendment_blocks": 32,
+      "unclassified_page_boundary_continuation_blocks": 32
+    },
+    {
+      "document_id": "5_IGST_ACT",
+      "document_title": "5-IGST Act",
+      "provision_type": "SECTION",
+      "physical_page_range": [
+        364,
+        391
+      ],
+      "toc_provisions": 28,
+      "provisions_extracted": 25,
+      "provision_coverage_percent": 89.29,
+      "amendment_notes_extracted": 25,
+      "amendment_references": 25,
+      "matched_references": 25,
+      "unmatched_references": 0,
+      "unmatched_reference_values": [],
+      "unreferenced_amendment_notes": 0,
+      "unreferenced_record_ids": [],
+      "duplicate_associations": 0,
+      "unknown_amendment_classifications": 1,
+      "notes_with_explicit_effective_dates": 23,
+      "notes_with_missing_or_uncertain_continuation": 0,
+      "incomplete_note_record_ids": [],
+      "unclassified_content_blocks": 16,
+      "unclassified_amendment_blocks": 3,
+      "unclassified_page_boundary_continuation_blocks": 3
+    },
+    {
+      "document_id": "6_IGST_RULES",
+      "document_title": "6-IGST Rules",
+      "provision_type": "RULE",
+      "physical_page_range": [
+        392,
+        403
+      ],
+      "toc_provisions": 9,
+      "provisions_extracted": 2,
+      "provision_coverage_percent": 22.22,
+      "amendment_notes_extracted": 8,
+      "amendment_references": 8,
+      "matched_references": 8,
+      "unmatched_references": 0,
+      "unmatched_reference_values": [],
+      "unreferenced_amendment_notes": 0,
+      "unreferenced_record_ids": [],
+      "duplicate_associations": 0,
+      "unknown_amendment_classifications": 0,
+      "notes_with_explicit_effective_dates": 8,
+      "notes_with_missing_or_uncertain_continuation": 0,
+      "incomplete_note_record_ids": [],
+      "unclassified_content_blocks": 6,
+      "unclassified_amendment_blocks": 0,
+      "unclassified_page_boundary_continuation_blocks": 0
+    },
+    {
+      "document_id": "7_UTGST_ACT",
+      "document_title": "7-UTGST Act",
+      "provision_type": "SECTION",
+      "physical_page_range": [
+        404,
+        423
+      ],
+      "toc_provisions": 29,
+      "provisions_extracted": 26,
+      "provision_coverage_percent": 89.66,
+      "amendment_notes_extracted": 9,
+      "amendment_references": 9,
+      "matched_references": 9,
+      "unmatched_references": 0,
+      "unmatched_reference_values": [],
+      "unreferenced_amendment_notes": 0,
+      "unreferenced_record_ids": [],
+      "duplicate_associations": 0,
+      "unknown_amendment_classifications": 1,
+      "notes_with_explicit_effective_dates": 7,
+      "notes_with_missing_or_uncertain_continuation": 0,
+      "incomplete_note_record_ids": [],
+      "unclassified_content_blocks": 13,
+      "unclassified_amendment_blocks": 0,
+      "unclassified_page_boundary_continuation_blocks": 0
+    },
+    {
+      "document_id": "8_GST_COMPENSATION_TO_STATES_ACT_2017",
+      "document_title": "8-GST (Compensation to States) Act, 2017",
+      "provision_type": "SECTION",
+      "physical_page_range": [
+        424,
+        435
+      ],
+      "toc_provisions": 15,
+      "provisions_extracted": 14,
+      "provision_coverage_percent": 93.33,
+      "amendment_notes_extracted": 10,
+      "amendment_references": 8,
+      "matched_references": 8,
+      "unmatched_references": 0,
+      "unmatched_reference_values": [],
+      "unreferenced_amendment_notes": 1,
+      "unreferenced_record_ids": [
+        "8_GST_COMPENSATION_TO_STATES_ACT_2017_NOTE_7"
+      ],
+      "duplicate_associations": 0,
+      "unknown_amendment_classifications": 1,
+      "notes_with_explicit_effective_dates": 9,
+      "notes_with_missing_or_uncertain_continuation": 0,
+      "incomplete_note_record_ids": [],
+      "unclassified_content_blocks": 27,
+      "unclassified_amendment_blocks": 0,
+      "unclassified_page_boundary_continuation_blocks": 0
+    }
+  ],
+  "totals": {
+    "provisions_extracted": 408,
+    "amendment_notes_extracted": 922,
+    "amendment_references": 929,
+    "matched_references": 927,
+    "unmatched_references": 2,
+    "unreferenced_amendment_notes": 7,
+    "duplicate_associations": 0,
+    "unknown_amendment_classifications": 70,
+    "notes_with_explicit_effective_dates": 560,
+    "notes_with_missing_or_uncertain_continuation": 8,
+    "unclassified_content_blocks": 158,
+    "unclassified_amendment_blocks": 78,
+    "toc_provisions": 482,
+    "provision_coverage_percent": 84.65,
+    "unclassified_page_boundary_continuation_blocks": 78
+  },
+  "limitations": [
+    "Provision counts are headings recognized by the current text parser, not guaranteed bookmark coverage.",
+    "Page-edge text with uncertain footnote continuation is retained as unclassified and its text is included in the extraction output.",
+    "Effective dates and operation labels are extracted statements, not legal verification."
+  ]
+}

@@ -1,0 +1,1392 @@
+{
+    "document_id": "2_CGST_ACT_FINAL",
+    "sections": [
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16",
+            "parent_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "type": "SECTION",
+            "identifier": "16",
+            "title": "Eligibility and conditions for taking input tax credit",
+            "text": "Eligibility and conditions for taking input tax credit",
+            "source_pages": [
+                47,
+                48,
+                49
+            ],
+            "amendment_references": [],
+            "amendment_notes": []
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17",
+            "parent_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "type": "SECTION",
+            "identifier": "17",
+            "title": "Apportionment of credit and blocked credits",
+            "text": "Apportionment of credit and blocked credits",
+            "source_pages": [
+                49,
+                50,
+                51,
+                52
+            ],
+            "amendment_references": [],
+            "amendment_notes": []
+        }
+    ],
+    "nodes": [
+        {
+            "id": "2_CGST_ACT_FINAL:ACT",
+            "parent_id": null,
+            "type": "ACT",
+            "identifier": "2_CGST_ACT_FINAL",
+            "title": "2-CGST Act-Final",
+            "text": "2-CGST Act-Final",
+            "source_pages": [
+                47,
+                48,
+                49,
+                50,
+                51,
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "parent_id": "2_CGST_ACT_FINAL:ACT",
+            "type": "CHAPTER",
+            "identifier": "V",
+            "title": "INPUT TAX CREDIT",
+            "text": "INPUT TAX CREDIT",
+            "source_pages": [
+                47,
+                48,
+                49,
+                50,
+                51,
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16",
+            "parent_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "type": "SECTION",
+            "identifier": "16",
+            "title": "Eligibility and conditions for taking input tax credit",
+            "text": "Eligibility and conditions for taking input tax credit",
+            "source_pages": [
+                47,
+                48,
+                49
+            ],
+            "amendment_references": [],
+            "amendment_notes": []
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:1",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "SUBSECTION",
+            "identifier": "1",
+            "title": "",
+            "text": "Every  registered person  shall,  subject  to such  conditions and  restrictions as may be prescribed and in the manner specified in section 49, be entitled to take credit of input tax charged on any supply of goods or services or both to him which are used or intended to be used in the course or furtherance of his business and the said amount shall be credited to the electronic credit ledger of such person.",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "SUBSECTION",
+            "identifier": "2",
+            "title": "",
+            "text": "Notwithstanding anything contained in this section, no registered person shall be entitled to the credit of any input tax in respect of any supply of goods or services or both to him unless,-",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:a",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "CLAUSE",
+            "identifier": "a",
+            "title": "",
+            "text": "he is in possession of a tax invoice or debit note issued by a supplier registered under this Act, or such other tax paying documents as may be prescribed;",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:aa",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "CLAUSE",
+            "identifier": "aa",
+            "title": "",
+            "text": "the details of the invoice or debit note referred to in clause (a) has been furnished by the  supplier  in  the  statement  of outward  supplies and such  details have been communicated to the recipient of such invoice or debit note in the manner specified under section 37;]",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "CLAUSE",
+            "identifier": "b",
+            "title": "",
+            "text": "he has received the goods or services or both.",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b",
+            "type": "EXPLANATION",
+            "identifier": "Explanation",
+            "title": "",
+            "text": "For the purposes of this clause,  it shall be deemed that the registered person has received the goods or, as the case may be, services-",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "where the services are provided by the supplier to any person on the direction of and on account of such registered person;]",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:ba",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "CLAUSE",
+            "identifier": "ba",
+            "title": "",
+            "text": "the details of input tax credit  in respect of the said supply communicated to such registered person under section 38 has not been restricted;]",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:c",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "CLAUSE",
+            "identifier": "c",
+            "title": "",
+            "text": "subject to the provisions of 4[section 41 5[***]], the tax charged in respect of such supply has been actually paid to the Government, either in cash or through utilisation of input tax credit admissible in respect of the said supply; and",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "CLAUSE",
+            "identifier": "d",
+            "title": "",
+            "text": "he has furnished the return under section 39:",
+            "source_pages": [
+                47
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "title": "",
+            "text": "where the goods against an invoice are received  in  lots or instalments, the registered person shall be entitled to take credit upon receipt of the last lot or instalment: 1 Inserted vide sec 109 of The Finance Act, 2021 (No. 13 of 2021), notified through Notification No. 39/2021- CT dated 21.12.2021, w.e.f. 01.01.2022. 2 Substituted vide sec 8 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), notified through Notification No.02/2019 dated 29.01.2019, w.e.f. 01.02.2019, prior to its substitution,  it was read as:  \"Explanation.- For the purposes of this clause, it shall be deemed that the registered person has received the goods where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;\". 3 Inserted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022. 4 Substituted vide sec 8 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), This amendment was not notified, later omitted, see note 5 below] before it was read as, \"section 41\" 5 Omitted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022, prior to its omission, it was read as: “or section 43A”. Ch-V : Input Tax Credit                                                 Sec 16-21",
+            "source_pages": [
+                47,
+                48
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-further-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "type": "PROVISO",
+            "identifier": "Provided further that",
+            "title": "",
+            "text": "where a recipient fails to pay to the supplier of goods or services or both, other than the supplies on which tax is payable on reverse charge basis, the amount towards the value of supply along with tax payable thereon within a period of one hundred and eighty days from the date of issue of invoice by the supplier, an amount equal to the input tax credit availed by the recipient shall be 6[paid by him along with interest payable under section 50], in such manner as may be prescribed:",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-also-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "type": "PROVISO",
+            "identifier": "Provided also that",
+            "title": "",
+            "text": "the recipient shall be entitled to avail of the credit of input tax on payment made by him 7[to the supplier] of the amount towards the value of supply of goods or services or both along with tax payable thereon.",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:3",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "SUBSECTION",
+            "identifier": "3",
+            "title": "",
+            "text": "Where the registered person has claimed depreciation on the tax component of the cost of capital goods and plant and machinery under the provisions of the Income tax Act, 1961 (43 of 1961), the input tax credit on the said tax component shall not be allowed.",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:4",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "SUBSECTION",
+            "identifier": "4",
+            "title": "",
+            "text": "A registered person shall not be entitled to take input tax credit in respect of any invoice or debit note for supply of goods or services or both after the 8[thirtieth day of November] following the end of financial year to which such invoice or 9[****] debit note pertains or furnishing of the relevant annual return, whichever is earlier. 10[Provided that the registered person shall be entitled to take input tax credit after the due date of furnishing of the return under section 39 for the month of September, 2018  till the due date of furnishing of the return under the said section for the month of March, 2019 in respect of any invoice or invoice relating to such debit note for supply of goods or services or both made during the financial year 2017-18, the details of which have been uploaded by the supplier under sub- section (1) of section 37  till the due date for furnishing the details under sub-section (1) of said section for the month of March, 2019.]",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:5",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "SUBSECTION",
+            "identifier": "5",
+            "title": "",
+            "text": "Notwithstanding anything contained in sub-section (4), in respect of an invoice or debit note for supply of goods or services or both pertaining to the Financial Years 2017- 18, 2018-19, 2019- 20 and 2020-21, the registered person shall be entitled to take input tax credit in any return under",
+            "source_pages": [
+                48
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "SUBSECTION",
+            "identifier": "6",
+            "title": "",
+            "text": "Where registration of a registered person is cancelled under section 29 and subsequently the cancellation of registration is revoked by any order, either under section 30 or pursuant to any order made by the Appellate Authority or the Appellate Tribunal or court and where availment of input tax credit in respect of an invoice or debit note was not restricted under sub-section (4) on the date of order of cancellation of registration, the said person shall be entitled to take the input tax credit in respect of such invoice or debit note for supply of goods or services or both, in a return under section 39,–– 6 Substituted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023, Prior to its substitution,  it was read as: \"added to his output tax liability, along with interest thereon\". 7 Inserted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023. 8 Substituted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022,  Prior to its substitution, it was read as: ''due date of furnishing of the return under section 39 for the month of September\". 9 Omitted vide sec 120 of The Finance Act, 2020 (No. 12 of 2020), notified through Notification No. 92/2020 - CT dated 22.12.2020, w.e.f. 01.01.2021, prior to its omission, it was read as: \"invoice relating to such\". 10 Inserted vide Order No. 02/2018  - The CGST (Second Removal  of  Difficulties) Order, 2018 dated 31.12.2018. 11 Inserted vide the Finance (No. 2) Act, 2024,  notified through  Notification No. 17/2024  - CT dated 27.09.2024. GST & Indirect Taxes Committee                                                   27 Ch-V : Input Tax Credit                                                 Sec 16-21",
+            "source_pages": [
+                48,
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6/CLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6",
+            "type": "CLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "filed upto thirtieth day of November following the financial year to which such invoice or debit note pertains or furnishing of the relevant annual return, whichever is earlier; or",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6/CLAUSE:i/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6/CLAUSE:i",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "for the period from the date of cancellation of registration or the effective date of cancellation of registration, as the case may be,  till the date of order of revocation of cancellation of registration, where such return is filed within thirty days from the date of order of revocation of cancellation of registration, whichever is later.]",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17",
+            "parent_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "type": "SECTION",
+            "identifier": "17",
+            "title": "Apportionment of credit and blocked credits",
+            "text": "Apportionment of credit and blocked credits",
+            "source_pages": [
+                49,
+                50,
+                51,
+                52
+            ],
+            "amendment_references": [],
+            "amendment_notes": []
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:1",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "SUBSECTION",
+            "identifier": "1",
+            "title": "",
+            "text": "Where the goods or services or both are used by the registered person partly for the purpose of any business and partly for other purposes, the amount of credit shall be restricted to so much of the input tax as is attributable to the purposes of his business.",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "SUBSECTION",
+            "identifier": "2",
+            "title": "",
+            "text": "Where the goods or services or both are used by the registered person partly for effecting taxable supplies including zero-rated supplies under this Act or under the Integrated Goods and Services Tax Act and partly for effecting exempt supplies under the said Acts, the amount of credit shall be restricted to so much of the input tax as is attributable to the said taxable supplies including zero-rated supplies.",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "SUBSECTION",
+            "identifier": "3",
+            "title": "",
+            "text": "The value of exempt supply under sub-section (2) shall be such as may be prescribed, and shall include supplies on which the recipient  is  liable  to pay tax on reverse charge basis, transactions in securities, sale of land and, subject to clause (b) of paragraph 5 of Schedule  II, sale of building.",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3",
+            "type": "EXPLANATION",
+            "identifier": "Explanation",
+            "title": "",
+            "text": "For the purposes of this sub-section, the expression \"value of exempt supply\" shall not include the value of activities or transactions specified in Schedule III, 13[except,––",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "the value of activities or transactions specified in paragraph 5 of the said Schedule; and",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "the value of such activities or transactions as may be prescribed in respect of clause (a) of paragraph 8 of the said Schedule;]",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "SUBSECTION",
+            "identifier": "4",
+            "title": "",
+            "text": "A banking company or a financial institution including a non-banking financial company, engaged in supplying services by way of accepting deposits, extending loans or advances shall have the option to either comply with the provisions of subsection (2), or avail of, every month, an amount equal to fifty per cent. of the eligible input tax credit on inputs, capital goods and input services in that month and the rest shall lapse:",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4/PROVISO:provided-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "title": "",
+            "text": "the option once exercised shall not be withdrawn during the remaining part of the financial year:",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4/PROVISO:provided-further-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4",
+            "type": "PROVISO",
+            "identifier": "Provided further that",
+            "title": "",
+            "text": "the restriction of fifty per cent. shall not apply to the tax paid on supplies made by one registered person to another registered person having the same Permanent Account Number.",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "SUBSECTION",
+            "identifier": "5",
+            "title": "",
+            "text": "Notwithstanding anything contained in sub-section (1) of section 16 and sub-section (1) of",
+            "source_pages": [
+                49
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "a",
+            "title": "",
+            "text": "motor vehicles for transportation of persons having approved seating capacity of not more than thirteen persons (including the driver), except when they are used for making the following taxable supplies, namely:- 12 Inserted vide sec 9 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), notified through Notification No.02/2019 – CT dated 29.01.2019, w.e.f. 01.02.2019. 13 Substituted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023, prior to  its substitution,  it was read as: \"except those specified  in paragraph 5 of the said Schedule\". 14 Substituted vide sec 9 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), notified through Notification 28                                         GST & Indirect Taxes Committee Ch-V : Input Tax Credit                                                 Sec 16-21",
+            "source_pages": [
+                49,
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "a",
+            "title": "",
+            "text": "further supply of such motor vehicles; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "b",
+            "title": "",
+            "text": "transportation of passengers; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "c",
+            "title": "",
+            "text": "imparting training on driving such motor vehicles;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:aa",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "aa",
+            "title": "",
+            "text": "vessels and aircraft except when they are used-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:aa/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:aa",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "for making the following taxable supplies, namely:-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:3",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "a",
+            "title": "",
+            "text": "further supply of such vessels or aircraft; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "b",
+            "title": "",
+            "text": "transportation of passengers; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "c",
+            "title": "",
+            "text": "imparting training on navigating such vessels; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:d",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "d",
+            "title": "",
+            "text": "imparting training on flying such aircraft;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:d/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:d",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "for transportation of goods;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "ab",
+            "title": "",
+            "text": "services of general insurance, servicing, repair and maintenance in so far as they relate to motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa):",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "title": "",
+            "text": "the input tax credit in respect of such services shall be available-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "where the motor vehicles, vessels or aircraft referred to in clause (a) or clause (aa) are used for the purposes specified therein;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "where received by a taxable person engaged-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:i:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "in the manufacture of such motor vehicles, vessels or aircraft; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:ii:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "in the supply of general insurance services in respect of such motor vehicles, vessels or aircraft insured by him;]",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "b",
+            "title": "",
+            "text": "15[the following supply of goods or services or both-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery, leasing, renting or hiring of motor vehicles, vessels or aircraft No. 02/2019 – CT dated 29.01.2019, w.e.f. 01.02.2019, prior to its substitution, it was read as: \"(a) motor vehicles and other conveyances except when they are used-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3/SUBCLAUSE:i:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "for making the following taxable supplies, namely:-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:4",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "a",
+            "title": "",
+            "text": "further supply of such vehicles or conveyances ;or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:4",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "b",
+            "title": "",
+            "text": "transportation of passengers; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "c",
+            "title": "",
+            "text": "imparting training on driving, flying, navigating such vehicles or conveyances;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "for transportation of goods;\" 15 Substituted vide sec 9 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), notified through Notification No. 02/2019 -CT dated 29.01.2019, w.e.f. 01.02.2019, prior to its substitution, it was read as: \"(b) the following supply of goods or services or both-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "food and beverages, outdoor catering, beauty treatment, health services, cosmetic and plastic surgery except where an inward supply of goods or services or both of a particular category  is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:ii:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "membership of a club, health and fitness centre;",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:iii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "type": "SUBCLAUSE",
+            "identifier": "iii",
+            "title": "",
+            "text": "rent-a-cab, life insurance and health insurance except where-",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:5",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "a",
+            "title": "",
+            "text": "the Government notifies the services which are obligatory for an employer to provide to its employees under any law for the time being in force; or",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "b",
+            "title": "",
+            "text": "such inward supply of goods or services or both of a particular category is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as part of a taxable composite or mixed supply; and",
+            "source_pages": [
+                50
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/SUBCLAUSE:iv",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "type": "SUBCLAUSE",
+            "identifier": "iv",
+            "title": "",
+            "text": "travel benefits extended to employees on vacation such as leave or home travel concession; \" GST & Indirect Taxes Committee                                                   29 Ch-V : Input Tax Credit                                                 Sec 16-21 referred  to  in clause  (a) or clause (aa) except when used  for the purposes specified therein, life insurance and health insurance:",
+            "source_pages": [
+                50,
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "title": "",
+            "text": "the input tax credit in respect of such goods or services or both shall be available where an inward supply of such goods or services or both is used by a registered person for making an outward taxable supply of the same category of goods or services or both or as an element of a taxable composite or mixed supply;",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "membership of a club, health and fitness centre; and",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that/SUBCLAUSE:iii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that",
+            "type": "SUBCLAUSE",
+            "identifier": "iii",
+            "title": "",
+            "text": "travel benefits extended to employees on vacation such as leave or home travel concession:",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "type": "PROVISO",
+            "identifier": "Provided that",
+            "title": "",
+            "text": "the input tax credit in respect of such goods or services or both shall be available, where  it is obligatory for an employer to provide the same to its employees under any law for the time being in force.]",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2/SUBCLAUSE:c",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2",
+            "type": "SUBCLAUSE",
+            "identifier": "c",
+            "title": "",
+            "text": "works contract services when supplied for construction of an immovable property (other than plant and machinery) except where it is an input service for further supply of works contract service;",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2/SUBCLAUSE:d",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2",
+            "type": "SUBCLAUSE",
+            "identifier": "d",
+            "title": "",
+            "text": "goods or services or both received by a taxable person for construction of an immovable property (other than 16[plant and machinery]) on his own account including when such goods or services or both are used in the course or furtherance of business.",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/EXPLANATION:explanation-1",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "type": "EXPLANATION",
+            "identifier": "Explanation   1",
+            "title": "",
+            "text": "]. - For  the  purposes  of  clauses  (c)  and   (d),  the  expression \"construction\" includes re-construction, renovation, additions or alterations or repairs, to the extent of capitalisation, to the said immovable property;",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/EXPLANATION:explanation-2",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "type": "EXPLANATION",
+            "identifier": "Explanation  2",
+            "title": "",
+            "text": "For  the  purposes  of  clause  (d),    it   is  hereby  clarified  that notwithstanding anything to the contrary contained in any judgment, decree or order of any court, tribunal, or other authority, any reference to “plant or machinery” shall be construed and shall always be deemed to have been construed as a reference to “plant and machinery”;]",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:e",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "e",
+            "title": "",
+            "text": "goods or services or both on which tax has been paid under section 10;",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:f",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "f",
+            "title": "",
+            "text": "goods or services or both received by a non-resident taxable person except on goods imported by him;",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:fa",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "fa",
+            "title": "",
+            "text": "goods or services or both received by a taxable person, which are used or intended to be used for activities relating to his obligations under corporate social responsibility referred to in section 135 of the Companies Act, 2013 (18 of 2013);]",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:g",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "g",
+            "title": "",
+            "text": "goods or services or both used for personal consumption;",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:h",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "h",
+            "title": "",
+            "text": "goods lost, stolen, destroyed, written off or disposed of by way of gift or free samples; and",
+            "source_pages": [
+                51
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "CLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "any tax paid in accordance with the provisions of 20[section 74 in respect of any period upto Financial Year 2023-24]. 16 Substituted vide the Finance Act, 2025, notified through Notification No. 16/2025 – CT dated 17.09.2025. Brought into force on 01.10.2025, effective retrospectively w.e.f. 01.07.2017. Prior to its substitution,  it was read as “plant or machinery”. 17 Substituted vide the Finance Act, 2025, notified through Notification No. 16/2025 – CT dated 17.09.2025, w.e.f. 01.10.2025. Prior to its substitution, it was read as: “Explanation”. 18 Inserted vide The Finance Act, 2025, notified through Notification No. 16/2025 – CT dated 17.09.2025, w.e.f. 01.10.2025. 19 Inserted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023. 30                                         GST & Indirect Taxes Committee Ch-V : Input Tax Credit                                                 Sec 16-21",
+            "source_pages": [
+                51,
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "SUBSECTION",
+            "identifier": "6",
+            "title": "",
+            "text": "The Government may prescribe the manner in which the credit referred to in sub-sections (1) and (2) may be attributed.",
+            "source_pages": [
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6",
+            "type": "EXPLANATION",
+            "identifier": "Explanation",
+            "title": "",
+            "text": "For the purposes of  this Chapter and Chapter  VI, the expression  \"plant and machinery\" means apparatus, equipment, and machinery fixed to earth by foundation or structural support that are used for making outward supply of goods or services or both and includes such foundation and structural supports but excludes-",
+            "source_pages": [
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation/SUBCLAUSE:i",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "i",
+            "title": "",
+            "text": "land, building or any other civil structures;",
+            "source_pages": [
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation/SUBCLAUSE:ii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "ii",
+            "title": "",
+            "text": "telecommunication towers; and",
+            "source_pages": [
+                52
+            ]
+        },
+        {
+            "id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation/SUBCLAUSE:iii",
+            "parent_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "type": "SUBCLAUSE",
+            "identifier": "iii",
+            "title": "",
+            "text": "pipelines laid outside the factory premises.",
+            "source_pages": [
+                52
+            ]
+        }
+    ],
+    "relationships": [
+        {
+            "source_id": "2_CGST_ACT_FINAL:ACT",
+            "target_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:1",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:a",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:aa",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:ba",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:c",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-further-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-also-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:3",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:4",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:5",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6/CLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6/CLAUSE:i",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:16/SUBSECTION:6/CLAUSE:i/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:ACT/CHAPTER:v",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:1",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:3/EXPLANATION:explanation/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4/PROVISO:provided-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:4/PROVISO:provided-further-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:aa",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:aa",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:aa/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:3",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:d",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:d",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:d/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:i:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:ab/PROVISO:provided-that/SUBCLAUSE:ii:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:3/SUBCLAUSE:i:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:4",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:4",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:ii:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:c:3/SUBCLAUSE:iii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:a:5",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/SUBCLAUSE:iv",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that/SUBCLAUSE:iii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2/SUBCLAUSE:c",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/PROVISO:provided-that:2/SUBCLAUSE:d",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/EXPLANATION:explanation-1",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:b:5/EXPLANATION:explanation-2",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:e",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:f",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:fa",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:g",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:h",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:5/CLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation/SUBCLAUSE:i",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation/SUBCLAUSE:ii",
+            "type": "HAS_CHILD"
+        },
+        {
+            "source_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation",
+            "target_id": "2_CGST_ACT_FINAL:SECTION:17/SUBSECTION:6/EXPLANATION:explanation/SUBCLAUSE:iii",
+            "type": "HAS_CHILD"
+        }
+    ],
+    "unclassified_text": [],
+    "validation": {
+        "errors": [],
+        "warnings": []
+    }
+}

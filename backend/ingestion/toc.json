@@ -1,0 +1,3150 @@
+{
+    "total_pages": 442,
+    "toc_entries": [
+        {
+            "level": 1,
+            "title": "0-Content Sheet",
+            "physical_page": 2
+        },
+        {
+            "level": 2,
+            "title": "GST Act(s) and Rule(s)",
+            "physical_page": 2
+        },
+        {
+            "level": 2,
+            "title": "The Institute of Chartered Accountants of India",
+            "physical_page": 2
+        },
+        {
+            "level": 2,
+            "title": "Foreword",
+            "physical_page": 4
+        },
+        {
+            "level": 2,
+            "title": "Preface",
+            "physical_page": 6
+        },
+        {
+            "level": 2,
+            "title": "Content",
+            "physical_page": 8
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER I: PRELIMINARY 1–12",
+            "physical_page": 8
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER II: ADMINISTRATION 13–14",
+            "physical_page": 8
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER III: LEVY AND COLLECTION OF TAX 15–20",
+            "physical_page": 8
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER IV: TIME AND VALUE OF SUPPLY 21–25",
+            "physical_page": 8
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER V: INPUT TAX CREDIT 26–34",
+            "physical_page": 8
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VI: REGISTRATION 35–42",
+            "physical_page": 9
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VII: TAX INVOICE, DEBIT AND CREDIT NOTES 43–46",
+            "physical_page": 9
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VIII: ACCOUNTS AND RECORDS 47–48",
+            "physical_page": 9
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER IX: RETURNS 49–59",
+            "physical_page": 9
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER X: PAYMENT OF TAX 60–66",
+            "physical_page": 10
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XI: REFUNDS 67–71",
+            "physical_page": 10
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XII: ASSESSMENT 72–74",
+            "physical_page": 10
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XIII: AUDIT 75–76",
+            "physical_page": 10
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XIV: INSPECTION, SEARCH, SEIZURE AND ARREST 77–80",
+            "physical_page": 10
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XV: DEMANDS AND RECOVERY 81–91",
+            "physical_page": 11
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XVI: LIABILITY TO PAY IN CERTAIN CASES 92–95",
+            "physical_page": 11
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XVII: ADVANCE RULING 96–103",
+            "physical_page": 12
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XVIII: APPEALS AND REVISION 104–120",
+            "physical_page": 12
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XIX: OFFENCES AND PENALTIES 121–132",
+            "physical_page": 12
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XX: TRANSITIONAL PROVISIONS 133–141",
+            "physical_page": 13
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER XXI: MISCELLANEOUS 142–154",
+            "physical_page": 13
+        },
+        {
+            "level": 2,
+            "title": "Chapter I : Preliminary [RuleS 1-2] 163-163",
+            "physical_page": 14
+        },
+        {
+            "level": 2,
+            "title": "Chapter II : Composition Levy [RuleS 3-7] 164-167",
+            "physical_page": 14
+        },
+        {
+            "level": 2,
+            "title": "Chapter III : Registration [RuleS 8-26] 168-188",
+            "physical_page": 14
+        },
+        {
+            "level": 2,
+            "title": "Chapter IV : Determination of value of supply [RuleS 27-35] 189-195",
+            "physical_page": 14
+        },
+        {
+            "level": 2,
+            "title": "Chapter V : Input tax credit [RuleS 36-45] 196-216",
+            "physical_page": 14
+        },
+        {
+            "level": 2,
+            "title": "Chapter VI : Tax invoice, credit and debit notes [RuleS 46-55A] 217-227",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter VII : Accounts and records [RuleS 56-58] 228-230",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter VIII : Returns [RuleS 59-84] 231-253",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter IX : Payment of tax [RuleS 85-88D] 254-261",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter X : Refund [RuleS 89-97A] 262-284",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XI : Assessment and audit [RuleS 98-102] 285-287",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XII : Advance ruling [RuleS 103-107A] 288-288",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XIII : Appeals and revision [RuleS 108-116] 289-296",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XIV : Transitional provisions [RuleS 117-121] 297-299",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XV : Anti-profiteering [RuleS 122-137] 300-306",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XVI : E-way rules [RuleS 138-138F] 307-322",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XVII : Inspection, search and seizure [RuleS 139-141] 323-323",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XVIII : Demands and recovery [RuleS 142-161] 324-334",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "Chapter XIX : Offences and penalties [RuleS 162-164] 335-340",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER I: PRELIMINARY 341–344",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER II: ADMINISTRATION 345",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER III: LEVY AND COLLECTION OF TAX 346–347",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER IV: DETERMINATION OF NATURE OF SUPPLY 348–349",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER V: PLACE OF SUPPLY OF GOODS OR SERVICES OR BOTH 350–357",
+            "physical_page": 15
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VI : REFUND OF INTEGRATED TAX TO INTERNATIONAL TOURIST 358",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VII: ZERO RATED SUPPLY 359-360",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VIII : APPORTIONMENT OF TAX AND SETTLEMENT OF FUNDS 361–363",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER IX: MISCELLANEOUS 364–366",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER I: PRELIMINARY 377-378",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER II: ADMINISTRATION 379-379",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER III: LEVY AND COLLECTION OF TAX 380-381",
+            "physical_page": 16
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER IV: PAYMENT OF TAX 382-382",
+            "physical_page": 17
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER V: INSPECTION, SEARCH SEIZURE AND ARREST 383-383",
+            "physical_page": 17
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VI: DEMANDS AND RECOVERY 384-384",
+            "physical_page": 17
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VII: ADVANCE RULING 385-385",
+            "physical_page": 17
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER VIII: TRANSITIONAL PROVISIONS 386-391",
+            "physical_page": 17
+        },
+        {
+            "level": 2,
+            "title": "CHAPTER IX: MISCELLANEOUS 392-394",
+            "physical_page": 17
+        },
+        {
+            "level": 1,
+            "title": "1. Relevant Extract of the Finance Act, 2026",
+            "physical_page": 18
+        },
+        {
+            "level": 1,
+            "title": "2-CGST Act-Final",
+            "physical_page": 20
+        },
+        {
+            "level": 2,
+            "title": "The Central Goods and  Services Tax Act, 2017",
+            "physical_page": 20
+        },
+        {
+            "level": 2,
+            "title": "THE CENTRAL GOODS AND SERVICES TAX ACT, 2017",
+            "physical_page": 22
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER I : PRELIMINARY",
+            "physical_page": 22
+        },
+        {
+            "level": 4,
+            "title": "Section 1. Short title, extent and commencement.-",
+            "physical_page": 22
+        },
+        {
+            "level": 4,
+            "title": "Section 2. Definitions.-",
+            "physical_page": 22
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER II : ADMINISTRATION",
+            "physical_page": 34
+        },
+        {
+            "level": 4,
+            "title": "Section 3. Officers under this Act.-",
+            "physical_page": 34
+        },
+        {
+            "level": 4,
+            "title": "Section 4. Appointment of Officers.-",
+            "physical_page": 34
+        },
+        {
+            "level": 4,
+            "title": "Section 5. Powers of officers.-",
+            "physical_page": 34
+        },
+        {
+            "level": 4,
+            "title": "Section 6. Authorisation of officers of State tax or Union territory tax as proper officer in certain circumstances.-",
+            "physical_page": 34
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER III : Levy and Collection of Tax",
+            "physical_page": 36
+        },
+        {
+            "level": 4,
+            "title": "Section 7. Scope of supply.-",
+            "physical_page": 36
+        },
+        {
+            "level": 4,
+            "title": "Section 8. Tax liability on composite and mixed supplies.-",
+            "physical_page": 37
+        },
+        {
+            "level": 4,
+            "title": "Section 9. Levy and collection.-",
+            "physical_page": 37
+        },
+        {
+            "level": 4,
+            "title": "Section 10. Composition levy.-",
+            "physical_page": 38
+        },
+        {
+            "level": 4,
+            "title": "Section 11. Power to grant Exemption from Tax.",
+            "physical_page": 40
+        },
+        {
+            "level": 4,
+            "title": "49F [Section 11A. Power not to recover Goods and Services Tax not levied or short-levied as a result of general practice",
+            "physical_page": 41
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IV : TIME AND VALUE OF SUPPLY",
+            "physical_page": 42
+        },
+        {
+            "level": 4,
+            "title": "Section 12. Time of Supply of Goods.-",
+            "physical_page": 42
+        },
+        {
+            "level": 4,
+            "title": "Section 13. Time of Supply of Services.-",
+            "physical_page": 43
+        },
+        {
+            "level": 4,
+            "title": "Section 14. Change in rate of tax in respect of supply of goods or services.-",
+            "physical_page": 44
+        },
+        {
+            "level": 4,
+            "title": "Section 15. Value of Taxable Supply.-",
+            "physical_page": 45
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER V : INPUT TAX CREDIT",
+            "physical_page": 47
+        },
+        {
+            "level": 4,
+            "title": "Section 16. Eligibility and conditions for taking input tax credit.",
+            "physical_page": 47
+        },
+        {
+            "level": 4,
+            "title": "Section 17. Apportionment of credit and blocked credits.-",
+            "physical_page": 49
+        },
+        {
+            "level": 4,
+            "title": "Section 18. Availability of credit in special circumstances.-",
+            "physical_page": 52
+        },
+        {
+            "level": 4,
+            "title": "Section 19. Taking input tax credit in respect of inputs and capital goods sent for job work.-",
+            "physical_page": 53
+        },
+        {
+            "level": 4,
+            "title": "78F [Section 20. Manner of distribution of credit by Input Service Distributor.-",
+            "physical_page": 54
+        },
+        {
+            "level": 4,
+            "title": "Section 21. Manner of recovery of credit distributed in excess.-",
+            "physical_page": 55
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VI : REGISTRATION",
+            "physical_page": 56
+        },
+        {
+            "level": 4,
+            "title": "Section 22. Persons liable for registration.-",
+            "physical_page": 56
+        },
+        {
+            "level": 4,
+            "title": "Section 23. Persons not liable for registration.-",
+            "physical_page": 57
+        },
+        {
+            "level": 4,
+            "title": "Section 24. Compulsory registration in certain cases.-",
+            "physical_page": 57
+        },
+        {
+            "level": 4,
+            "title": "Section 25. Procedure for registration.-",
+            "physical_page": 58
+        },
+        {
+            "level": 4,
+            "title": "Section 26. Deemed registration.",
+            "physical_page": 60
+        },
+        {
+            "level": 4,
+            "title": "Section 27. Special provisions relating to casual taxable person and non-resident taxable person.-",
+            "physical_page": 60
+        },
+        {
+            "level": 4,
+            "title": "Section 28. Amendment of registration.-",
+            "physical_page": 60
+        },
+        {
+            "level": 4,
+            "title": "Section 29. Cancellation 93F [or suspension] of registration.-",
+            "physical_page": 61
+        },
+        {
+            "level": 4,
+            "title": "Section 30. Revocation of cancellation of registration.-",
+            "physical_page": 62
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VII : TAX INVOICE, DEBIT AND CREDIT NOTES",
+            "physical_page": 64
+        },
+        {
+            "level": 4,
+            "title": "Section 31. Tax Invoice.-",
+            "physical_page": 64
+        },
+        {
+            "level": 4,
+            "title": "105F [Section 31A. Facility of digital payment to recipient.-",
+            "physical_page": 65
+        },
+        {
+            "level": 4,
+            "title": "Section 32. Prohibition of unauthorised collection of tax.-",
+            "physical_page": 65
+        },
+        {
+            "level": 4,
+            "title": "Section 33. Amount of tax to be indicated in tax invoice and other documents.-",
+            "physical_page": 66
+        },
+        {
+            "level": 4,
+            "title": "Section 34. Credit and debit notes.-",
+            "physical_page": 66
+        },
+        {
+            "level": 3,
+            "title": "Chapter VIII – Accounts and Records",
+            "physical_page": 68
+        },
+        {
+            "level": 4,
+            "title": "Section 35. Accounts and other records.-",
+            "physical_page": 68
+        },
+        {
+            "level": 4,
+            "title": "Section 36. Period of retention of accounts.-",
+            "physical_page": 69
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IX: RETURNS",
+            "physical_page": 70
+        },
+        {
+            "level": 4,
+            "title": "Section 37. Furnishing details of outward supplies.",
+            "physical_page": 70
+        },
+        {
+            "level": 4,
+            "title": "126F [Section 38. Communication of details of inward supplies and input tax credit.",
+            "physical_page": 71
+        },
+        {
+            "level": 4,
+            "title": "Section 39. Furnishing of returns.-",
+            "physical_page": 73
+        },
+        {
+            "level": 4,
+            "title": "Section 40. First return.",
+            "physical_page": 75
+        },
+        {
+            "level": 4,
+            "title": "Section 41. 144F [Availment of input tax credit",
+            "physical_page": 76
+        },
+        {
+            "level": 4,
+            "title": "Section 42. 145F [***].",
+            "physical_page": 76
+        },
+        {
+            "level": 4,
+            "title": "Section 43. 146F [***]",
+            "physical_page": 77
+        },
+        {
+            "level": 4,
+            "title": "Section 43A. 147F [***]",
+            "physical_page": 78
+        },
+        {
+            "level": 4,
+            "title": "148F [Section 44. Annual return. -",
+            "physical_page": 78
+        },
+        {
+            "level": 4,
+            "title": "Section 45. Final return. -",
+            "physical_page": 79
+        },
+        {
+            "level": 4,
+            "title": "Section 46. Notice to return defaulters. -",
+            "physical_page": 80
+        },
+        {
+            "level": 4,
+            "title": "Section 47. Levy of late fee. -",
+            "physical_page": 80
+        },
+        {
+            "level": 4,
+            "title": "Section 48. Goods and services tax practitioners. -",
+            "physical_page": 80
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER X: PAYMENT OF TAX",
+            "physical_page": 81
+        },
+        {
+            "level": 4,
+            "title": "Section 49. Payment of tax, interest, penalty and other amounts.-",
+            "physical_page": 81
+        },
+        {
+            "level": 4,
+            "title": "165F [Section 49A. Utilisation of input tax credit subject to certain conditions.-",
+            "physical_page": 83
+        },
+        {
+            "level": 4,
+            "title": "166F [Section 49B. Order of utilisation of input tax credit.-",
+            "physical_page": 83
+        },
+        {
+            "level": 4,
+            "title": "Section 50. Interest on delayed payment of tax.-",
+            "physical_page": 83
+        },
+        {
+            "level": 4,
+            "title": "170F Section 51. Tax deduction at source.-",
+            "physical_page": 84
+        },
+        {
+            "level": 4,
+            "title": "Section 52. Collection of tax at source.-",
+            "physical_page": 85
+        },
+        {
+            "level": 4,
+            "title": "Section 53. Transfer of input tax credit.-",
+            "physical_page": 87
+        },
+        {
+            "level": 4,
+            "title": "181F [Section 53A. Transfer of certain amounts.-",
+            "physical_page": 87
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XI : REFUNDS",
+            "physical_page": 88
+        },
+        {
+            "level": 4,
+            "title": "Section 54. Refund of tax.-",
+            "physical_page": 88
+        },
+        {
+            "level": 4,
+            "title": "Section 55. Refund in certain cases.-",
+            "physical_page": 91
+        },
+        {
+            "level": 4,
+            "title": "Section 56. Interest on delayed refunds.-",
+            "physical_page": 92
+        },
+        {
+            "level": 4,
+            "title": "Section 57. Consumer Welfare Fund.-",
+            "physical_page": 92
+        },
+        {
+            "level": 4,
+            "title": "Section 58. Utilisation of Fund.-",
+            "physical_page": 92
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XII : ASSESSMENT",
+            "physical_page": 93
+        },
+        {
+            "level": 4,
+            "title": "Section 59. Self-assessment. -",
+            "physical_page": 93
+        },
+        {
+            "level": 4,
+            "title": "Section 60. Provisional assessment.-",
+            "physical_page": 93
+        },
+        {
+            "level": 4,
+            "title": "Section 61. Scrutiny of returns.-",
+            "physical_page": 93
+        },
+        {
+            "level": 4,
+            "title": "Section 62. Assessment of non-filers of returns.-",
+            "physical_page": 94
+        },
+        {
+            "level": 4,
+            "title": "Section 63. Assessment of unregistered persons.-",
+            "physical_page": 94
+        },
+        {
+            "level": 4,
+            "title": "Section 64. Summary assessment in certain special cases. -",
+            "physical_page": 94
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XIII : AUDIT",
+            "physical_page": 96
+        },
+        {
+            "level": 4,
+            "title": "Section 65. Audit by tax authorities.-",
+            "physical_page": 96
+        },
+        {
+            "level": 4,
+            "title": "Section 66. Special audit.-",
+            "physical_page": 96
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XIV : INSPECTION, SEARCH, SEIZURE AND ARREST",
+            "physical_page": 98
+        },
+        {
+            "level": 4,
+            "title": "Section 67. Power of inspection, search and seizure.-",
+            "physical_page": 98
+        },
+        {
+            "level": 4,
+            "title": "Section 68. Inspection of goods in movement.-",
+            "physical_page": 99
+        },
+        {
+            "level": 4,
+            "title": "Section 69. Power to arrest. -",
+            "physical_page": 99
+        },
+        {
+            "level": 4,
+            "title": "Section 70. Power to summon persons to give evidence and produce documents.-",
+            "physical_page": 100
+        },
+        {
+            "level": 4,
+            "title": "Section 71. Access to business premises.-",
+            "physical_page": 100
+        },
+        {
+            "level": 4,
+            "title": "Section 72. Officers to assist proper officers.-",
+            "physical_page": 100
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XV : DEMANDS AND RECOVERY",
+            "physical_page": 102
+        },
+        {
+            "level": 4,
+            "title": "Section 73. Determination of tax 206F [pertaining to the period upto Financial Year 2023-24], not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised for any reason other than fraud or any wilful-misstatement or ...",
+            "physical_page": 102
+        },
+        {
+            "level": 4,
+            "title": "Section 74. Determination of tax 208F [pertaining to the period upto Financial Year 2023-24] not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised by reason of fraud or any willful-misstatement or suppression o...",
+            "physical_page": 103
+        },
+        {
+            "level": 4,
+            "title": "212F [Section 74A. Determination of tax not paid or short paid or erroneously refunded or input tax credit wrongly availed or utilised for any reason pertaining to Financial Year 2024-25 onwards.",
+            "physical_page": 104
+        },
+        {
+            "level": 4,
+            "title": "Section 75. General provisions relating to determination of tax.-",
+            "physical_page": 106
+        },
+        {
+            "level": 4,
+            "title": "Section 76. Tax collected but not paid to Government.-",
+            "physical_page": 108
+        },
+        {
+            "level": 4,
+            "title": "Section 77. Tax wrongfully collected and paid to Central Government or State Government.-",
+            "physical_page": 108
+        },
+        {
+            "level": 4,
+            "title": "Section 78. Initiation of recovery proceedings.-",
+            "physical_page": 109
+        },
+        {
+            "level": 4,
+            "title": "Section 79. Recovery of tax.-",
+            "physical_page": 109
+        },
+        {
+            "level": 4,
+            "title": "Section 80. Payment of tax and other amount in instalments.-",
+            "physical_page": 110
+        },
+        {
+            "level": 4,
+            "title": "Section 81. Transfer of property to be void in certain cases.-",
+            "physical_page": 111
+        },
+        {
+            "level": 4,
+            "title": "Section 82. Tax to be first charge on property.-",
+            "physical_page": 111
+        },
+        {
+            "level": 4,
+            "title": "Section 83. Provisional attachment to protect revenue in certain cases.-",
+            "physical_page": 111
+        },
+        {
+            "level": 4,
+            "title": "Section 84. Continuation and validation of certain recovery proceedings.-",
+            "physical_page": 111
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XVI : LIABILITY TO PAY IN CERTAIN CASES",
+            "physical_page": 113
+        },
+        {
+            "level": 4,
+            "title": "Section 85. Liability in case of transfer of business.-",
+            "physical_page": 113
+        },
+        {
+            "level": 4,
+            "title": "Section 86. Liability of agent and principal.-",
+            "physical_page": 113
+        },
+        {
+            "level": 4,
+            "title": "Section 87. Liability in case of amalgamation or merger of companies.-",
+            "physical_page": 113
+        },
+        {
+            "level": 4,
+            "title": "Section 88. Liability in case of company in liquidation.-",
+            "physical_page": 113
+        },
+        {
+            "level": 4,
+            "title": "Section 89. Liability of directors of private company.-",
+            "physical_page": 114
+        },
+        {
+            "level": 4,
+            "title": "Section 90. Liability of partners of firm to pay tax.-",
+            "physical_page": 114
+        },
+        {
+            "level": 4,
+            "title": "Section 91. Liability of guardians, trustees, etc.-",
+            "physical_page": 114
+        },
+        {
+            "level": 4,
+            "title": "Section 92. Liability of Court of Wards, etc.-",
+            "physical_page": 114
+        },
+        {
+            "level": 4,
+            "title": "Section 93. Special provisions regarding liability to pay tax, interest or penalty in certain cases.-",
+            "physical_page": 115
+        },
+        {
+            "level": 4,
+            "title": "Section 94. Liability in other cases.-",
+            "physical_page": 115
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XVII : ADVANCE RULING",
+            "physical_page": 117
+        },
+        {
+            "level": 4,
+            "title": "Section 95. Definitions.-",
+            "physical_page": 117
+        },
+        {
+            "level": 4,
+            "title": "Section 96. Authority for advance ruling.-",
+            "physical_page": 117
+        },
+        {
+            "level": 4,
+            "title": "Section 97. Application for advance ruling.-",
+            "physical_page": 117
+        },
+        {
+            "level": 4,
+            "title": "Section 98. Procedure on receipt of application.-",
+            "physical_page": 118
+        },
+        {
+            "level": 4,
+            "title": "Section 99. Appellate Authority for Advance Ruling. -",
+            "physical_page": 118
+        },
+        {
+            "level": 4,
+            "title": "Section 100. Appeal to Appellate Authority. -",
+            "physical_page": 118
+        },
+        {
+            "level": 4,
+            "title": "Section 101. Orders of Appellate Authority.",
+            "physical_page": 119
+        },
+        {
+            "level": 4,
+            "title": "225F [Section 101A. Constitution of National Appellate Authority for Advance Ruling.",
+            "physical_page": 119
+        },
+        {
+            "level": 4,
+            "title": "227F [Section 101B. Appeal to National Appellate Authority.",
+            "physical_page": 121
+        },
+        {
+            "level": 4,
+            "title": "228F [Section 101C. Order of National Appellate Authority.",
+            "physical_page": 121
+        },
+        {
+            "level": 4,
+            "title": "Section 102. Rectification of advance ruling.",
+            "physical_page": 122
+        },
+        {
+            "level": 4,
+            "title": "Section 103. Applicability of advance ruling.",
+            "physical_page": 122
+        },
+        {
+            "level": 4,
+            "title": "Section 104. Advance ruling to be void in certain circumstances.",
+            "physical_page": 123
+        },
+        {
+            "level": 4,
+            "title": "Section 105. 238F [Powers of Authority, Appellate Authority and National Appellate Authority]-",
+            "physical_page": 123
+        },
+        {
+            "level": 4,
+            "title": "Section 106. 241F [Procedure of Authority, Appellate Authority and National Appellate Authority]",
+            "physical_page": 124
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XVIII : APPEALS AND REVISION",
+            "physical_page": 125
+        },
+        {
+            "level": 4,
+            "title": "Section 107. Appeals to Appellate Authority.",
+            "physical_page": 125
+        },
+        {
+            "level": 4,
+            "title": "Section 108. Powers of Revisional Authority.-",
+            "physical_page": 126
+        },
+        {
+            "level": 4,
+            "title": "Section 109. Constitution of Appellate Tribunal and Benches thereof.-",
+            "physical_page": 127
+        },
+        {
+            "level": 4,
+            "title": "Section 110. President and Members of Appellate Tribunal, their qualification, appointment, conditions of service, etc.-",
+            "physical_page": 130
+        },
+        {
+            "level": 4,
+            "title": "Section 111. Procedure before Appellate Tribunal.-",
+            "physical_page": 135
+        },
+        {
+            "level": 4,
+            "title": "Section 112. Appeals to Appellate Tribunal.-",
+            "physical_page": 136
+        },
+        {
+            "level": 4,
+            "title": "Section 113. Orders of Appellate Tribunal.-",
+            "physical_page": 137
+        },
+        {
+            "level": 4,
+            "title": "262F [Section 114. Financial and administrative powers of President.-",
+            "physical_page": 138
+        },
+        {
+            "level": 4,
+            "title": "Section 115. Interest on refund of amount paid for admission of appeal.-",
+            "physical_page": 138
+        },
+        {
+            "level": 4,
+            "title": "Section 116. Appearance by authorised representative.-",
+            "physical_page": 138
+        },
+        {
+            "level": 4,
+            "title": "Section 117. Appeal to High Court.-",
+            "physical_page": 139
+        },
+        {
+            "level": 4,
+            "title": "Section 118. Appeal to Supreme Court.-",
+            "physical_page": 140
+        },
+        {
+            "level": 4,
+            "title": "Section 119. Sums due to be paid notwithstanding appeal, etc.-",
+            "physical_page": 140
+        },
+        {
+            "level": 4,
+            "title": "Section 120. Appeal not to be filed in certain cases.-",
+            "physical_page": 141
+        },
+        {
+            "level": 4,
+            "title": "Section 121. Non-appealable decisions and orders.-",
+            "physical_page": 141
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XIX : OFFENCES AND PENALTIES",
+            "physical_page": 142
+        },
+        {
+            "level": 4,
+            "title": "Section 122. Penalty for certain offences.-",
+            "physical_page": 142
+        },
+        {
+            "level": 4,
+            "title": "272F [Section 122A. Penalty for failure to register certain machines used in manufacture of goods as per special procedure",
+            "physical_page": 144
+        },
+        {
+            "level": 4,
+            "title": "273F [Section 122B. Penalty for failure to comply with track and trace mechanism.-",
+            "physical_page": 144
+        },
+        {
+            "level": 4,
+            "title": "Section 123. Penalty for failure to furnish information return.-",
+            "physical_page": 144
+        },
+        {
+            "level": 4,
+            "title": "Section 124. Fine for failure to furnish statistics.-",
+            "physical_page": 144
+        },
+        {
+            "level": 4,
+            "title": "Section 125. General penalty.-",
+            "physical_page": 145
+        },
+        {
+            "level": 4,
+            "title": "Section 126. General disciplines related to penalty.-",
+            "physical_page": 145
+        },
+        {
+            "level": 4,
+            "title": "Section 127. Power to impose penalty in certain cases.-",
+            "physical_page": 145
+        },
+        {
+            "level": 4,
+            "title": "Section 128. Power to waive penalty or fee or both.-",
+            "physical_page": 145
+        },
+        {
+            "level": 4,
+            "title": "275F [Section 128A. Waiver of interest or penalty or both relating to demands raised under section 73, for certain tax periods",
+            "physical_page": 145
+        },
+        {
+            "level": 4,
+            "title": "Section 129. Detention, seizure and release of goods and conveyances in transit.-",
+            "physical_page": 146
+        },
+        {
+            "level": 4,
+            "title": "Section 130. Confiscation of goods or conveyances and levy of penalty.-",
+            "physical_page": 148
+        },
+        {
+            "level": 4,
+            "title": "Section 131. Confiscation or penalty not to interfere with other punishments. -",
+            "physical_page": 149
+        },
+        {
+            "level": 4,
+            "title": "Section 132. Punishment for certain offences.-",
+            "physical_page": 149
+        },
+        {
+            "level": 4,
+            "title": "Section 133. Liability of officers and certain other persons.-",
+            "physical_page": 151
+        },
+        {
+            "level": 4,
+            "title": "Section 134. Cognizance of offences.-",
+            "physical_page": 151
+        },
+        {
+            "level": 4,
+            "title": "Section 135. Presumption of culpable mental state.-",
+            "physical_page": 151
+        },
+        {
+            "level": 4,
+            "title": "Section 136. Relevancy of statements under certain circumstances.-",
+            "physical_page": 151
+        },
+        {
+            "level": 4,
+            "title": "Section 137. Offences by companies.-",
+            "physical_page": 152
+        },
+        {
+            "level": 4,
+            "title": "Section 138. Compounding of offences. -",
+            "physical_page": 152
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XX : TRANSITIONAL PROVISIONS",
+            "physical_page": 154
+        },
+        {
+            "level": 4,
+            "title": "Section 139. Migration of existing taxpayers.-",
+            "physical_page": 154
+        },
+        {
+            "level": 4,
+            "title": "Section 140. Transitional arrangements for input tax credit.-",
+            "physical_page": 154
+        },
+        {
+            "level": 4,
+            "title": "Section 141. Transitional provisions relating to job work.-",
+            "physical_page": 158
+        },
+        {
+            "level": 4,
+            "title": "Section 142. Miscellaneous transitional provisions.-",
+            "physical_page": 159
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XXI : MISCELLANEOUS",
+            "physical_page": 163
+        },
+        {
+            "level": 4,
+            "title": "Section 143. Job work procedure.-",
+            "physical_page": 163
+        },
+        {
+            "level": 4,
+            "title": "Section 144. Presumption as to documents in certain cases.-",
+            "physical_page": 164
+        },
+        {
+            "level": 4,
+            "title": "Section 145. Admissibility of micro films, facsimile copies of documents and computer printouts as documents and as evidence.-",
+            "physical_page": 164
+        },
+        {
+            "level": 4,
+            "title": "Section 146. Common Portal.-",
+            "physical_page": 164
+        },
+        {
+            "level": 4,
+            "title": "Section 147. Deemed exports.-",
+            "physical_page": 165
+        },
+        {
+            "level": 4,
+            "title": "Section 148. Special procedure for certain processes.-",
+            "physical_page": 165
+        },
+        {
+            "level": 4,
+            "title": "313F [Section 148A. Track and trace mechanism for certain goods.",
+            "physical_page": 165
+        },
+        {
+            "level": 4,
+            "title": "Section 149. Goods and services tax compliance rating.-",
+            "physical_page": 165
+        },
+        {
+            "level": 4,
+            "title": "Section 150. Obligation to furnish information return.-",
+            "physical_page": 166
+        },
+        {
+            "level": 4,
+            "title": "314F [Section 151. Power to call for information.",
+            "physical_page": 167
+        },
+        {
+            "level": 4,
+            "title": "Section 152. Bar on disclosure of information.-",
+            "physical_page": 167
+        },
+        {
+            "level": 4,
+            "title": "Section 153. Taking assistance from an expert.-",
+            "physical_page": 167
+        },
+        {
+            "level": 4,
+            "title": "Section 154. Power to take samples.-",
+            "physical_page": 168
+        },
+        {
+            "level": 4,
+            "title": "Section 155. Burden of proof.-",
+            "physical_page": 168
+        },
+        {
+            "level": 4,
+            "title": "Section 156. Persons deemed to be public servants.-",
+            "physical_page": 168
+        },
+        {
+            "level": 4,
+            "title": "Section 157. Protection of action taken under this Act.-",
+            "physical_page": 168
+        },
+        {
+            "level": 4,
+            "title": "Section 158. Disclosure of information by a public servant.-",
+            "physical_page": 168
+        },
+        {
+            "level": 4,
+            "title": "318F [Section 158A. Consent based sharing of information furnished by taxable person",
+            "physical_page": 169
+        },
+        {
+            "level": 4,
+            "title": "Section 159. Publication of information in respect of persons in certain cases.-",
+            "physical_page": 170
+        },
+        {
+            "level": 4,
+            "title": "Section 160. Assessment proceedings, etc., not to be invalid on certain grounds.-",
+            "physical_page": 170
+        },
+        {
+            "level": 4,
+            "title": "Section 161. Rectification of errors apparent on the face of record.-",
+            "physical_page": 170
+        },
+        {
+            "level": 4,
+            "title": "Section 162. Bar on jurisdiction of civil courts.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 163. Levy of fee.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 164. Power of Government to make rules.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 165. Power to make regulations.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 166. Laying of rules, regulations and notifications.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 167. Delegation of powers.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 168. Power to issue instructions or directions.-",
+            "physical_page": 171
+        },
+        {
+            "level": 4,
+            "title": "Section 324F [168A. Power of Government to extend time limit in special circumstances.-",
+            "physical_page": 172
+        },
+        {
+            "level": 4,
+            "title": "Section 169. Service of notice in certain circumstances.-",
+            "physical_page": 172
+        },
+        {
+            "level": 4,
+            "title": "Section 170. Rounding off of tax, etc.-",
+            "physical_page": 173
+        },
+        {
+            "level": 4,
+            "title": "Section 171. Anti-profiteering measure.-",
+            "physical_page": 173
+        },
+        {
+            "level": 4,
+            "title": "Section 172. Removal of difficulties.-",
+            "physical_page": 174
+        },
+        {
+            "level": 4,
+            "title": "Section 173. Amendment of Act 32 of 1994.-",
+            "physical_page": 174
+        },
+        {
+            "level": 4,
+            "title": "Section 174. Repeal and saving.-",
+            "physical_page": 174
+        },
+        {
+            "level": 3,
+            "title": "ScheduleS",
+            "physical_page": 176
+        },
+        {
+            "level": 4,
+            "title": "SCHEDULE I",
+            "physical_page": 176
+        },
+        {
+            "level": 4,
+            "title": "SCHEDULE II",
+            "physical_page": 177
+        },
+        {
+            "level": 4,
+            "title": "SCHEDULE III",
+            "physical_page": 179
+        },
+        {
+            "level": 1,
+            "title": "3. Points to Note",
+            "physical_page": 182
+        },
+        {
+            "level": 2,
+            "title": "POINTS TO NOTE",
+            "physical_page": 182
+        },
+        {
+            "level": 1,
+            "title": "4-CGST Rules",
+            "physical_page": 184
+        },
+        {
+            "level": 2,
+            "title": "The Central Goods and  Services Tax Rules, 2017",
+            "physical_page": 184
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER I : Preliminary",
+            "physical_page": 186
+        },
+        {
+            "level": 4,
+            "title": "Rule 1. Short title 0F [****] and commencement. -",
+            "physical_page": 186
+        },
+        {
+            "level": 4,
+            "title": "Rule 2. Definitions. -",
+            "physical_page": 186
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER II : 1F [Composition levy]",
+            "physical_page": 187
+        },
+        {
+            "level": 4,
+            "title": "Rule 3. Intimation for composition levy. -",
+            "physical_page": 187
+        },
+        {
+            "level": 4,
+            "title": "Rule 4. Effective date for composition levy. -",
+            "physical_page": 188
+        },
+        {
+            "level": 4,
+            "title": "Rule 5. Conditions and restrictions for composition levy. -",
+            "physical_page": 188
+        },
+        {
+            "level": 4,
+            "title": "Rule 6. Validity of composition levy. -",
+            "physical_page": 189
+        },
+        {
+            "level": 4,
+            "title": "Rule 7. Rate of tax of the composition levy.-",
+            "physical_page": 189
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER III : REGISTRATION",
+            "physical_page": 191
+        },
+        {
+            "level": 4,
+            "title": "Rule 8. Application for registration. -",
+            "physical_page": 191
+        },
+        {
+            "level": 4,
+            "title": "Rule 9. Verification of the application and approval. -",
+            "physical_page": 193
+        },
+        {
+            "level": 4,
+            "title": "27F [Rule 9A. Grant of registration electronically-",
+            "physical_page": 195
+        },
+        {
+            "level": 4,
+            "title": "Rule 10. Issue of registration certificate. -",
+            "physical_page": 195
+        },
+        {
+            "level": 4,
+            "title": "30F [Rule 10A. Furnishing of Bank Account Details. -",
+            "physical_page": 196
+        },
+        {
+            "level": 4,
+            "title": "33F [Rule 10B. Aadhaar authentication for registered person.-",
+            "physical_page": 197
+        },
+        {
+            "level": 4,
+            "title": "34F [Rule 11. Separate registration for multiple places of business within a State or a Union territory. -",
+            "physical_page": 197
+        },
+        {
+            "level": 4,
+            "title": "Rule 12. Grant of registration to persons required to deduct tax at source or to collect tax at source. -",
+            "physical_page": 198
+        },
+        {
+            "level": 4,
+            "title": "Rule 13. Grant of registration to non-resident taxable person. -",
+            "physical_page": 199
+        },
+        {
+            "level": 4,
+            "title": "Rule 14. Grant of registration to a person supplying online information and database access or retrieval services from a place outside India to a non-taxable online recipient 40F [or to a person supplying online money gaming from a place outside India...",
+            "physical_page": 199
+        },
+        {
+            "level": 4,
+            "title": "42F [Rule 14A. Option for taxpayers having monthly output tax liability below threshold limit. -",
+            "physical_page": 199
+        },
+        {
+            "level": 4,
+            "title": "Rule 15. Extension in period of operation by casual taxable person and non-resident taxable person. -",
+            "physical_page": 201
+        },
+        {
+            "level": 4,
+            "title": "Rule 16. Suo moto registration. -",
+            "physical_page": 201
+        },
+        {
+            "level": 4,
+            "title": "43F [Rule 16A. Grant of temporary identification number; -",
+            "physical_page": 201
+        },
+        {
+            "level": 4,
+            "title": "Rule 17. Assignment of Unique Identity Number to certain special entities. -",
+            "physical_page": 201
+        },
+        {
+            "level": 4,
+            "title": "Rule 18. Display of registration certificate and Goods and Services Tax Identification Number on the name board. -",
+            "physical_page": 202
+        },
+        {
+            "level": 4,
+            "title": "Rule 19. Amendment of registration. -",
+            "physical_page": 202
+        },
+        {
+            "level": 4,
+            "title": "Rule 20. Application for cancellation of registration. -",
+            "physical_page": 203
+        },
+        {
+            "level": 4,
+            "title": "Rule 21. Registration to be cancelled in certain cases. -",
+            "physical_page": 204
+        },
+        {
+            "level": 4,
+            "title": "57F [Rule 21A. Suspension of registration. -",
+            "physical_page": 204
+        },
+        {
+            "level": 4,
+            "title": "Rule 22. Cancellation of registration.",
+            "physical_page": 206
+        },
+        {
+            "level": 4,
+            "title": "Rule 23. Revocation of cancellation of registration. -",
+            "physical_page": 207
+        },
+        {
+            "level": 4,
+            "title": "Rule 24. Migration of persons registered under the existing law. -",
+            "physical_page": 208
+        },
+        {
+            "level": 4,
+            "title": "83F [Rule 25. Physical verification of business premises in certain cases. –",
+            "physical_page": 209
+        },
+        {
+            "level": 4,
+            "title": "Rule 26. Method of authentication. -",
+            "physical_page": 209
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IV - Determination of value of supply",
+            "physical_page": 212
+        },
+        {
+            "level": 4,
+            "title": "Rule 27. Value of supply of goods or services where the consideration is not wholly in money. -",
+            "physical_page": 212
+        },
+        {
+            "level": 4,
+            "title": "Rule 28. Value of supply of goods or services or both between distinct or related persons, other than through an agent. -",
+            "physical_page": 212
+        },
+        {
+            "level": 4,
+            "title": "Rule 29. Value of supply of goods made or received through an agent. -",
+            "physical_page": 213
+        },
+        {
+            "level": 4,
+            "title": "Rule 30. Value of supply of goods or services or both based on cost. -",
+            "physical_page": 213
+        },
+        {
+            "level": 4,
+            "title": "Rule 31. Residual method for determination of value of supply of goods or services or both.",
+            "physical_page": 213
+        },
+        {
+            "level": 4,
+            "title": "91F [Rule 31A. Value of supply in case of lottery, betting, gambling and horse racing. -",
+            "physical_page": 213
+        },
+        {
+            "level": 4,
+            "title": "94F [Rule 31B. Value of supply in case of online gaming including online money gaming.–",
+            "physical_page": 214
+        },
+        {
+            "level": 4,
+            "title": "95F [Rule 31C. Value of supply of actionable claims in case of casino.–",
+            "physical_page": 214
+        },
+        {
+            "level": 4,
+            "title": "96F [Rule 31D. Value of supply of goods on basis of retail sale price.-",
+            "physical_page": 214
+        },
+        {
+            "level": 4,
+            "title": "Rule 32. Determination of value in respect of certain supplies.-",
+            "physical_page": 215
+        },
+        {
+            "level": 4,
+            "title": "97F [Rule 32A. Value of supply in cases where Kerala Flood Cess is applicable.-",
+            "physical_page": 217
+        },
+        {
+            "level": 4,
+            "title": "Rule 33. Value of supply of services in case of pure agent.-",
+            "physical_page": 217
+        },
+        {
+            "level": 4,
+            "title": "98F [Rule 34. Rate of exchange of currency, other than Indian rupees, for determination of value. -",
+            "physical_page": 218
+        },
+        {
+            "level": 4,
+            "title": "Rule 35. Value of supply inclusive of integrated tax, central tax, State tax, Union territory tax. -",
+            "physical_page": 218
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER V - Input tax credit",
+            "physical_page": 219
+        },
+        {
+            "level": 4,
+            "title": "Rule 36. Documentary requirements and conditions for claiming input tax credit.-",
+            "physical_page": 219
+        },
+        {
+            "level": 4,
+            "title": "Rule 37. Reversal of input tax credit in the case of non-payment of consideration.-",
+            "physical_page": 220
+        },
+        {
+            "level": 4,
+            "title": "112F [Rule 37A. Reversal of input tax credit in the case of non-payment of tax by the supplier and re-availment thereof.-",
+            "physical_page": 221
+        },
+        {
+            "level": 4,
+            "title": "Rule 38. Claim of credit by a banking company or a financial institution.-",
+            "physical_page": 221
+        },
+        {
+            "level": 4,
+            "title": "Rule 39. Procedure for distribution of input tax credit by Input Service Distributor.-",
+            "physical_page": 222
+        },
+        {
+            "level": 4,
+            "title": "Rule 40. Manner of claiming credit in special circumstances.-",
+            "physical_page": 225
+        },
+        {
+            "level": 4,
+            "title": "Rule 41. Transfer of credit on sale, merger, amalgamation, lease or transfer of a business.-",
+            "physical_page": 226
+        },
+        {
+            "level": 4,
+            "title": "126F [Rule 41A. Transfer of credit on obtaining separate registration for multiple places of business within a State or Union territory.-",
+            "physical_page": 227
+        },
+        {
+            "level": 4,
+            "title": "Rule 42. Manner of determination of input tax credit in respect of inputs or input services and reversal thereof. -",
+            "physical_page": 227
+        },
+        {
+            "level": 4,
+            "title": "Rule 43. Manner of determination of input tax credit in respect of capital goods and reversal thereof in certain cases.-",
+            "physical_page": 231
+        },
+        {
+            "level": 4,
+            "title": "Rule 44. Manner of reversal of credit under special circumstances.-",
+            "physical_page": 237
+        },
+        {
+            "level": 4,
+            "title": "162F [Rule 44A. Manner of reversal of credit of Additional duty of Customs in respect of Gold dore bar. -",
+            "physical_page": 238
+        },
+        {
+            "level": 4,
+            "title": "Rule 45. Conditions and restrictions in respect of inputs and capital goods sent to the job worker.-",
+            "physical_page": 238
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VI - Tax invoice, credit and debit notes",
+            "physical_page": 240
+        },
+        {
+            "level": 4,
+            "title": "Rule 46. Tax invoice.-",
+            "physical_page": 240
+        },
+        {
+            "level": 4,
+            "title": "181F [Rule 46A. Invoice-cum-bill of supply. -",
+            "physical_page": 242
+        },
+        {
+            "level": 4,
+            "title": "Rule 47. Time limit for issuing tax invoice.-",
+            "physical_page": 242
+        },
+        {
+            "level": 4,
+            "title": "183F [Rule 47A. Time limit for issuing tax invoice in cases where recipient is required to issue invoice. -",
+            "physical_page": 243
+        },
+        {
+            "level": 4,
+            "title": "Rule 48. Manner of issuing invoice.-",
+            "physical_page": 243
+        },
+        {
+            "level": 4,
+            "title": "Rule 49. Bill of supply.-",
+            "physical_page": 243
+        },
+        {
+            "level": 4,
+            "title": "Rule 50. Receipt voucher.-",
+            "physical_page": 244
+        },
+        {
+            "level": 4,
+            "title": "Rule 51. Refund voucher. -",
+            "physical_page": 245
+        },
+        {
+            "level": 4,
+            "title": "Rule 52. Payment voucher.-",
+            "physical_page": 245
+        },
+        {
+            "level": 4,
+            "title": "Rule 53. Revised tax invoice and credit or debit notes.-",
+            "physical_page": 245
+        },
+        {
+            "level": 4,
+            "title": "Rule 54. Tax invoice in special cases.-",
+            "physical_page": 247
+        },
+        {
+            "level": 4,
+            "title": "Rule 55. Transportation of goods without issue of invoice.-",
+            "physical_page": 249
+        },
+        {
+            "level": 4,
+            "title": "201F [Rule 55A. Tax Invoice or bill of supply to accompany transport of goods. -",
+            "physical_page": 250
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VII - Accounts and records",
+            "physical_page": 251
+        },
+        {
+            "level": 4,
+            "title": "Rule 56. Maintenance of accounts by registered persons. -",
+            "physical_page": 251
+        },
+        {
+            "level": 4,
+            "title": "Rule 57. Generation and maintenance of electronic records.-",
+            "physical_page": 252
+        },
+        {
+            "level": 4,
+            "title": "Rule 58. Records to be maintained by owner or operator of godown or warehouse and transporters.-",
+            "physical_page": 253
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VIII : Returns",
+            "physical_page": 254
+        },
+        {
+            "level": 4,
+            "title": "203F [Rule 59. Form and manner of furnishing details of outward supplies.-",
+            "physical_page": 254
+        },
+        {
+            "level": 4,
+            "title": "215F [Rule 60. Form and manner of ascertaining details of inward supplies.-",
+            "physical_page": 257
+        },
+        {
+            "level": 4,
+            "title": "219F [Rule 61. Form and manner of furnishing of return.-",
+            "physical_page": 259
+        },
+        {
+            "level": 4,
+            "title": "Rule 62. 221F [Form and manner of submission of statement and return]. -",
+            "physical_page": 262
+        },
+        {
+            "level": 4,
+            "title": "Rule 63. Form and manner of submission of return by non-resident taxable person.-",
+            "physical_page": 263
+        },
+        {
+            "level": 4,
+            "title": "232F [Rule 64. Form and manner of submission of return by persons providing online information and data base access or retrieval services and by persons supplying online money gaming from a place outside India to a person in India.-",
+            "physical_page": 263
+        },
+        {
+            "level": 4,
+            "title": "Rule 65. Form and manner of submission of return by an Input Service Distributor.-",
+            "physical_page": 264
+        },
+        {
+            "level": 4,
+            "title": "Rule 66. Form and manner of submission of return by a person required to deduct tax at source .-",
+            "physical_page": 264
+        },
+        {
+            "level": 4,
+            "title": "Rule 67. Form and manner of submission of statement of supplies through an e-commerce operator .-",
+            "physical_page": 264
+        },
+        {
+            "level": 4,
+            "title": "241F [Rule 67A. Manner of furnishing of return or details of outward supplies by short messaging service facility.-",
+            "physical_page": 265
+        },
+        {
+            "level": 4,
+            "title": "Rule 68. Notice to non-filers of returns .-",
+            "physical_page": 265
+        },
+        {
+            "level": 4,
+            "title": "Rule 69. 242F [****]",
+            "physical_page": 265
+        },
+        {
+            "level": 4,
+            "title": "Rule 70. 243F [****]",
+            "physical_page": 266
+        },
+        {
+            "level": 4,
+            "title": "Rule 71. 244F [****]",
+            "physical_page": 266
+        },
+        {
+            "level": 4,
+            "title": "Rule 72. 245F [****]",
+            "physical_page": 267
+        },
+        {
+            "level": 4,
+            "title": "Rule 73. 246F [****]",
+            "physical_page": 267
+        },
+        {
+            "level": 4,
+            "title": "Rule 74. 247F [****]",
+            "physical_page": 267
+        },
+        {
+            "level": 4,
+            "title": "Rule 75. 248F [****]",
+            "physical_page": 267
+        },
+        {
+            "level": 4,
+            "title": "Rule 76. 249F [****]",
+            "physical_page": 268
+        },
+        {
+            "level": 4,
+            "title": "Rule 77. 250F [****]",
+            "physical_page": 268
+        },
+        {
+            "level": 4,
+            "title": "Rule 78. Matching of details furnished by the e-Commerce operator with the details furnished by the supplier.-",
+            "physical_page": 268
+        },
+        {
+            "level": 4,
+            "title": "Rule 79. 252F [****]",
+            "physical_page": 268
+        },
+        {
+            "level": 4,
+            "title": "253F [Rule 80. Annual return .-",
+            "physical_page": 269
+        },
+        {
+            "level": 4,
+            "title": "Rule 81. Final return .-",
+            "physical_page": 270
+        },
+        {
+            "level": 4,
+            "title": "Rule 82. Details of inward supplies of persons having Unique Identity Number.-",
+            "physical_page": 270
+        },
+        {
+            "level": 4,
+            "title": "Rule 83. Provisions relating to a goods and services tax practitioner .-",
+            "physical_page": 270
+        },
+        {
+            "level": 4,
+            "title": "263F [Rule 83A. Examination of Goods and Services Tax Practitioners.-",
+            "physical_page": 273
+        },
+        {
+            "level": 4,
+            "title": "265F [Rule 83B. Surrender of enrolment of goods and services tax practitioner.-",
+            "physical_page": 275
+        },
+        {
+            "level": 4,
+            "title": "Rule 84. Conditions for purposes of appearance .-",
+            "physical_page": 276
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IX - Payment of tax",
+            "physical_page": 277
+        },
+        {
+            "level": 4,
+            "title": "Rule 85. Electronic Liability Register.-",
+            "physical_page": 277
+        },
+        {
+            "level": 4,
+            "title": "Rule 86. Electronic Credit Ledger.-",
+            "physical_page": 277
+        },
+        {
+            "level": 4,
+            "title": "273F [Rule 86A. Conditions of use of amount available in electronic credit ledger.-",
+            "physical_page": 278
+        },
+        {
+            "level": 4,
+            "title": "274F [Rule 86B. Restrictions on use of amount available in electronic credit ledger.-",
+            "physical_page": 279
+        },
+        {
+            "level": 4,
+            "title": "Rule 87. Electronic Cash Ledger.-",
+            "physical_page": 280
+        },
+        {
+            "level": 4,
+            "title": "Rule 88. Identification number for each transaction.-",
+            "physical_page": 282
+        },
+        {
+            "level": 4,
+            "title": "288F [Rule 88A. Order of utilization of input tax credit.-",
+            "physical_page": 282
+        },
+        {
+            "level": 4,
+            "title": "289F [Rule 88B. Manner of calculating interest on delayed payment of tax.-",
+            "physical_page": 282
+        },
+        {
+            "level": 4,
+            "title": "292F [Rule 88 C. Manner of dealing with difference in liability reported in statement of outward supplies and that reported in return.-",
+            "physical_page": 283
+        },
+        {
+            "level": 4,
+            "title": "294F [Rule 88D. Manner of dealing with difference in input tax credit available in auto-generated statement containing the details of input tax credit and that availed in return.-",
+            "physical_page": 284
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER X - Refund",
+            "physical_page": 285
+        },
+        {
+            "level": 4,
+            "title": "Rule 89. Application for refund of tax, interest, penalty, fees or any other amount.-",
+            "physical_page": 285
+        },
+        {
+            "level": 4,
+            "title": "Rule 90. Acknowledgement.-",
+            "physical_page": 292
+        },
+        {
+            "level": 4,
+            "title": "Rule 91. Grant of provisional refund.-",
+            "physical_page": 292
+        },
+        {
+            "level": 4,
+            "title": "Rule 92. Order sanctioning refund.-",
+            "physical_page": 293
+        },
+        {
+            "level": 4,
+            "title": "Rule 93. Credit of the amount of rejected refund claim.-",
+            "physical_page": 295
+        },
+        {
+            "level": 4,
+            "title": "Rule 94. Order sanctioning interest on delayed refunds.-",
+            "physical_page": 295
+        },
+        {
+            "level": 4,
+            "title": "Rule 95. Refund of tax to certain persons.-",
+            "physical_page": 296
+        },
+        {
+            "level": 4,
+            "title": "354F [Rule 95A. ***]",
+            "physical_page": 296
+        },
+        {
+            "level": 4,
+            "title": "355F [Rule 95B. Refund of tax paid on inward supplies of goods received by Canteen Stores Department",
+            "physical_page": 297
+        },
+        {
+            "level": 4,
+            "title": "Rule 96. Refund of integrated tax paid on goods 356F [or services] exported out of India.-",
+            "physical_page": 297
+        },
+        {
+            "level": 4,
+            "title": "376F [Rule 96A. 377F [Export] of goods or services under bond or Letter of Undertaking.-",
+            "physical_page": 301
+        },
+        {
+            "level": 4,
+            "title": "382F [Rule 96B. Recovery of refund of unutilised input tax credit or integrated tax paid on export of goods where export proceeds not realised.-",
+            "physical_page": 302
+        },
+        {
+            "level": 4,
+            "title": "384F [Rule 96C. Bank Account for credit of refund.-",
+            "physical_page": 303
+        },
+        {
+            "level": 4,
+            "title": "385F [Rule 97. Consumer Welfare Fund.-",
+            "physical_page": 303
+        },
+        {
+            "level": 4,
+            "title": "389F [Rule 97A. Manual filing and processing. -",
+            "physical_page": 307
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XI - Assessment and audit",
+            "physical_page": 308
+        },
+        {
+            "level": 4,
+            "title": "Rule 98. Provisional Assessment.-",
+            "physical_page": 308
+        },
+        {
+            "level": 4,
+            "title": "Rule 99. Scrutiny of returns.-",
+            "physical_page": 308
+        },
+        {
+            "level": 4,
+            "title": "390F [Rule 100. Assessment in certain cases.-",
+            "physical_page": 309
+        },
+        {
+            "level": 4,
+            "title": "Rule 101. Audit.-",
+            "physical_page": 309
+        },
+        {
+            "level": 4,
+            "title": "Rule 102. Special Audit.-",
+            "physical_page": 310
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XII - Advance ruling",
+            "physical_page": 311
+        },
+        {
+            "level": 4,
+            "title": "Rule 103. Qualification and appointment of members of the Authority for Advance Ruling.",
+            "physical_page": 311
+        },
+        {
+            "level": 4,
+            "title": "Rule 104. Form and manner of application to the Authority for Advance Ruling.-",
+            "physical_page": 311
+        },
+        {
+            "level": 4,
+            "title": "Rule 105. Certification of copies of advance rulings pronounced by the Authority.-",
+            "physical_page": 311
+        },
+        {
+            "level": 4,
+            "title": "Rule 106. Form and manner of appeal to the Appellate Authority for Advance Ruling.-",
+            "physical_page": 311
+        },
+        {
+            "level": 4,
+            "title": "Rule 107. Certification of copies of the advance rulings pronounced by the Appellate Authority. -",
+            "physical_page": 311
+        },
+        {
+            "level": 4,
+            "title": "393F [Rule 107A. Manual filing and processing. -",
+            "physical_page": 311
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XIII - Appeals and revision",
+            "physical_page": 312
+        },
+        {
+            "level": 4,
+            "title": "Rule 108. Appeal to the Appellate Authority.-",
+            "physical_page": 312
+        },
+        {
+            "level": 4,
+            "title": "397F [Rule 109. Application to the Appellate Authority.-",
+            "physical_page": 312
+        },
+        {
+            "level": 4,
+            "title": "400F [Rule 109A. Appointment of Appellate Authority.-",
+            "physical_page": 313
+        },
+        {
+            "level": 4,
+            "title": "403F [Rule 109B. Notice to person and order of revisional authority in case of revision. -",
+            "physical_page": 314
+        },
+        {
+            "level": 4,
+            "title": "404F [Rule 109C. Withdrawal of Appeal. -",
+            "physical_page": 314
+        },
+        {
+            "level": 4,
+            "title": "405F [Rule 110. Appeal to the Appellate Tribunal.-",
+            "physical_page": 314
+        },
+        {
+            "level": 4,
+            "title": "413F [Rule 111. Application to the Appellate Tribunal.-",
+            "physical_page": 316
+        },
+        {
+            "level": 4,
+            "title": "Rule 112. Production of additional evidence before the Appellate Authority or the Appellate Tribunal.-",
+            "physical_page": 317
+        },
+        {
+            "level": 4,
+            "title": "Rule113. Order of Appellate Authority or Appellate Tribunal.-",
+            "physical_page": 318
+        },
+        {
+            "level": 4,
+            "title": "423F [Rule 113A. Withdrawal of Appeal or Application filed before the Appellate Tribunal",
+            "physical_page": 318
+        },
+        {
+            "level": 4,
+            "title": "Rule 114. Appeal to the High Court.-",
+            "physical_page": 319
+        },
+        {
+            "level": 4,
+            "title": "Rule 115. Demand confirmed by the Court.-",
+            "physical_page": 319
+        },
+        {
+            "level": 4,
+            "title": "Rule 116. Disqualification for misconduct of an authorised representative.-",
+            "physical_page": 319
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XIV - Transitional provisions",
+            "physical_page": 320
+        },
+        {
+            "level": 4,
+            "title": "Rule 117. Tax or duty credit carried forward under any existing law or on goods held in stock on the appointed day.-",
+            "physical_page": 320
+        },
+        {
+            "level": 4,
+            "title": "Rule 118. Declaration to be made under clause (c) of sub-section (11) of section142.-",
+            "physical_page": 322
+        },
+        {
+            "level": 4,
+            "title": "Rule 119. Declaration of stock held by a principal and 431F [job-worker].-",
+            "physical_page": 322
+        },
+        {
+            "level": 4,
+            "title": "Rule 120. Details of goods sent on approval basis.-",
+            "physical_page": 322
+        },
+        {
+            "level": 4,
+            "title": "434F [Rule 120A.435F [Revision of declaration in FORM GST TRAN-1]",
+            "physical_page": 322
+        },
+        {
+            "level": 4,
+            "title": "Rule 121. Recovery of credit wrongly availed.-",
+            "physical_page": 322
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XV - Anti-profiteering",
+            "physical_page": 323
+        },
+        {
+            "level": 4,
+            "title": "Rule 122. 437F [****]",
+            "physical_page": 323
+        },
+        {
+            "level": 4,
+            "title": "Rule 123. Constitution of the Standing Committee and Screening Committees. -",
+            "physical_page": 323
+        },
+        {
+            "level": 4,
+            "title": "Rule 124. 438F [****]",
+            "physical_page": 323
+        },
+        {
+            "level": 4,
+            "title": "Rule 125. 439F [****]",
+            "physical_page": 324
+        },
+        {
+            "level": 4,
+            "title": "Rule 126. Power to determine the methodology and procedure. -",
+            "physical_page": 324
+        },
+        {
+            "level": 4,
+            "title": "Rule 127. 440F [Functions] of the Authority. -",
+            "physical_page": 324
+        },
+        {
+            "level": 4,
+            "title": "Rule 128. Examination of application by the Standing Committee and Screening Committee.-",
+            "physical_page": 325
+        },
+        {
+            "level": 4,
+            "title": "Rule 129. Initiation and conduct of proceedings. -",
+            "physical_page": 325
+        },
+        {
+            "level": 4,
+            "title": "Rule 130. Confidentiality of information. -",
+            "physical_page": 326
+        },
+        {
+            "level": 4,
+            "title": "Rule131. Cooperation with other agencies or statutory authorities. -",
+            "physical_page": 326
+        },
+        {
+            "level": 4,
+            "title": "Rule 132. Power to summon persons to give evidence and produce documents. -",
+            "physical_page": 326
+        },
+        {
+            "level": 4,
+            "title": "Rule 133. Order of the Authority. -",
+            "physical_page": 327
+        },
+        {
+            "level": 4,
+            "title": "Rule 134. 467F [****]",
+            "physical_page": 328
+        },
+        {
+            "level": 4,
+            "title": "Rule 135. Compliance by the registered person. -",
+            "physical_page": 328
+        },
+        {
+            "level": 4,
+            "title": "Rule 136. Monitoring of the order. -",
+            "physical_page": 329
+        },
+        {
+            "level": 4,
+            "title": "Rule 137. 468F [****]",
+            "physical_page": 329
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XVI - E-way rules",
+            "physical_page": 330
+        },
+        {
+            "level": 4,
+            "title": "471F [Rule 138. Information to be furnished prior to commencement of movement of goods and generation of e-way bill. -",
+            "physical_page": 330
+        },
+        {
+            "level": 4,
+            "title": "479F [Rule 138A. Documents and devices to be carried by a person-in-charge of a conveyance. -",
+            "physical_page": 340
+        },
+        {
+            "level": 4,
+            "title": "482F [Rule 138B. Verification of documents and conveyances. -",
+            "physical_page": 341
+        },
+        {
+            "level": 4,
+            "title": "483F [Rule 138C. Inspection and verification of goods. -",
+            "physical_page": 342
+        },
+        {
+            "level": 4,
+            "title": "485F [Rule 138D. Facility for uploading information regarding detention of vehicle.-",
+            "physical_page": 342
+        },
+        {
+            "level": 4,
+            "title": "487F [Rule 138E. Restriction on furnishing of information in PART A of FORM GST EWB-01.-",
+            "physical_page": 342
+        },
+        {
+            "level": 4,
+            "title": "499F [Rule 138F. Information to be furnished in case of intra-State movement of gold, precious stones, etc. and generation of e-way bills thereof.-",
+            "physical_page": 344
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XVII - Inspection, search and seizure",
+            "physical_page": 346
+        },
+        {
+            "level": 4,
+            "title": "Rule 139. Inspection, search and seizure. -",
+            "physical_page": 346
+        },
+        {
+            "level": 4,
+            "title": "Rule 140. Bond and security for release of seized goods. -",
+            "physical_page": 346
+        },
+        {
+            "level": 4,
+            "title": "Rule 141. Procedure in respect of seized goods. -",
+            "physical_page": 346
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XVIII - Demands and recovery",
+            "physical_page": 347
+        },
+        {
+            "level": 4,
+            "title": "501F [Rule 142. Notice and order for demand of amounts payable under the Act. -",
+            "physical_page": 347
+        },
+        {
+            "level": 4,
+            "title": "519F [Rule 142A. Procedure for recovery of dues under existing laws. -",
+            "physical_page": 349
+        },
+        {
+            "level": 4,
+            "title": "520F [Rule 142B. Intimation of certain amounts liable to be recovered under section 79 of the Act.-",
+            "physical_page": 349
+        },
+        {
+            "level": 4,
+            "title": "Rule 143. Recovery by deduction from any money owed. -",
+            "physical_page": 350
+        },
+        {
+            "level": 4,
+            "title": "Rule 144. Recovery by sale of goods under the control of proper officer . -",
+            "physical_page": 350
+        },
+        {
+            "level": 4,
+            "title": "521F [Rule 144A. Recovery of penalty by sale of goods or conveyance detained or seized in transit.-",
+            "physical_page": 351
+        },
+        {
+            "level": 4,
+            "title": "Rule 145. Recovery from a third person . -",
+            "physical_page": 352
+        },
+        {
+            "level": 4,
+            "title": "Rule 146. Recovery through execution of a decree, etc. -",
+            "physical_page": 352
+        },
+        {
+            "level": 4,
+            "title": "Rule 147. Recovery by sale of movable or immovable property .-",
+            "physical_page": 352
+        },
+        {
+            "level": 4,
+            "title": "Rule 148. Prohibition against bidding or purchase by officer. -",
+            "physical_page": 353
+        },
+        {
+            "level": 4,
+            "title": "Rule 149. Prohibition against sale on holidays. -",
+            "physical_page": 353
+        },
+        {
+            "level": 4,
+            "title": "Rule 150. Assistance by police. -",
+            "physical_page": 353
+        },
+        {
+            "level": 4,
+            "title": "Rule 151. Attachment of debts and shares, etc. -",
+            "physical_page": 354
+        },
+        {
+            "level": 4,
+            "title": "Rule 152. Attachment of property in custody of courts or Public Officer. -",
+            "physical_page": 354
+        },
+        {
+            "level": 4,
+            "title": "Rule 153. Attachment of interest in partnership. -",
+            "physical_page": 354
+        },
+        {
+            "level": 4,
+            "title": "522F [Rule 154. Disposal of proceeds of sale of goods or conveyance and movable or immovable property. -",
+            "physical_page": 354
+        },
+        {
+            "level": 4,
+            "title": "Rule 155. Recovery through land revenue authority . -",
+            "physical_page": 355
+        },
+        {
+            "level": 4,
+            "title": "Rule 156. Recovery through court . -",
+            "physical_page": 355
+        },
+        {
+            "level": 4,
+            "title": "Rule 157. Recovery from surety . -",
+            "physical_page": 355
+        },
+        {
+            "level": 4,
+            "title": "Rule 158. Payment of tax and other amounts in instalments . -",
+            "physical_page": 355
+        },
+        {
+            "level": 4,
+            "title": "Rule 159. Provisional attachment of property. -",
+            "physical_page": 356
+        },
+        {
+            "level": 4,
+            "title": "Rule 160. Recovery from company in liquidation . -",
+            "physical_page": 356
+        },
+        {
+            "level": 4,
+            "title": "Rule 161. Continuation of certain recovery proceedings. -",
+            "physical_page": 357
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER XIX - Offences and penalties",
+            "physical_page": 358
+        },
+        {
+            "level": 4,
+            "title": "Rule 162. Procedure for compounding of offences. -",
+            "physical_page": 358
+        },
+        {
+            "level": 4,
+            "title": "534F [Rule 163. Consent based sharing of information.-",
+            "physical_page": 359
+        },
+        {
+            "level": 4,
+            "title": "536F [Rule 164. Procedure and conditions for closure of proceedings under section 128A in respect of demands issued under section 73.-",
+            "physical_page": 360
+        },
+        {
+            "level": 1,
+            "title": "5-IGST Act",
+            "physical_page": 364
+        },
+        {
+            "level": 2,
+            "title": "THE INTEGRATED GOODS AND SERVICES TAX ACT, 2017",
+            "physical_page": 366
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER I: Preliminary",
+            "physical_page": 366
+        },
+        {
+            "level": 4,
+            "title": "Section 1. Short title, extent and commencement.-",
+            "physical_page": 366
+        },
+        {
+            "level": 4,
+            "title": "Section 2. Definitions.-",
+            "physical_page": 366
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER II : Administration",
+            "physical_page": 370
+        },
+        {
+            "level": 4,
+            "title": "Section 3. Appointment of Officers.-",
+            "physical_page": 370
+        },
+        {
+            "level": 4,
+            "title": "Section 4. Authorisation of officers of State tax or Union territory tax as proper officer in certain circumstances.-",
+            "physical_page": 370
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER III : Levy And Collection Of Tax",
+            "physical_page": 371
+        },
+        {
+            "level": 4,
+            "title": "Section 5. Levy and collection.-",
+            "physical_page": 371
+        },
+        {
+            "level": 4,
+            "title": "Section 6. Power to grant Exemption from tax.-",
+            "physical_page": 372
+        },
+        {
+            "level": 4,
+            "title": "8F [Section 6A. Power not to recover Goods and Services Tax not levied or short-levied as a result of general practice",
+            "physical_page": 372
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IV : Determination Of Nature Of Supply",
+            "physical_page": 373
+        },
+        {
+            "level": 4,
+            "title": "Section 7. Inter-State supply.-",
+            "physical_page": 373
+        },
+        {
+            "level": 4,
+            "title": "Section 8. Intra-State supply. -",
+            "physical_page": 373
+        },
+        {
+            "level": 4,
+            "title": "Section 9. Supplies in territorial waters. -",
+            "physical_page": 374
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER V : Place Of Supply Of Goods Or Services  Or Both",
+            "physical_page": 375
+        },
+        {
+            "level": 4,
+            "title": "Section 10. Place of supply of goods other than supply of goods imported into, or exported from India.-",
+            "physical_page": 375
+        },
+        {
+            "level": 4,
+            "title": "Section 11. Place of supply of goods imported into, or exported from India. -",
+            "physical_page": 375
+        },
+        {
+            "level": 4,
+            "title": "Section 12. Place of supply of services where location of supplier and recipient is in India.-",
+            "physical_page": 375
+        },
+        {
+            "level": 4,
+            "title": "Section 13. Place of supply of services where location of supplier or location of recipient is outside India.-",
+            "physical_page": 378
+        },
+        {
+            "level": 4,
+            "title": "Section 14. Special provision for payment of tax by a supplier of online information and database access or retrieval services. -",
+            "physical_page": 381
+        },
+        {
+            "level": 4,
+            "title": "15F [Section 14A. Special provision for specified actionable claims supplied by a person located outside taxable territory.",
+            "physical_page": 381
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VI :  Refund Of Integrated Tax  To International Tourist",
+            "physical_page": 383
+        },
+        {
+            "level": 4,
+            "title": "Section 15. Refund of integrated tax paid on supply of goods to tourist leaving India.-",
+            "physical_page": 383
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VII : Zero Rated Supply",
+            "physical_page": 384
+        },
+        {
+            "level": 4,
+            "title": "Section 16. Zero rated supply.-",
+            "physical_page": 384
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VIII : Apportionment Of Tax And  Settlement Of Funds",
+            "physical_page": 386
+        },
+        {
+            "level": 4,
+            "title": "Section 17. Apportionment of tax and settlement of funds. -",
+            "physical_page": 386
+        },
+        {
+            "level": 4,
+            "title": "22F [Section 17A. Transfer of Certain Amounts-",
+            "physical_page": 387
+        },
+        {
+            "level": 4,
+            "title": "Section 18. Transfer of input tax credit. -",
+            "physical_page": 387
+        },
+        {
+            "level": 4,
+            "title": "Section 19. Tax wrongfully collected and paid to Central Government or State Government. -",
+            "physical_page": 388
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IX : Miscellaneous",
+            "physical_page": 389
+        },
+        {
+            "level": 4,
+            "title": "Section 20. Application of provisions of Central Goods and Services Tax Act. -",
+            "physical_page": 389
+        },
+        {
+            "level": 4,
+            "title": "Section 21. Import of services made on or after the appointed day. -",
+            "physical_page": 390
+        },
+        {
+            "level": 4,
+            "title": "Section 22. Power to make rules. -",
+            "physical_page": 390
+        },
+        {
+            "level": 4,
+            "title": "Section 23. Power to make regulations. -",
+            "physical_page": 390
+        },
+        {
+            "level": 4,
+            "title": "Section 24. Laying of rules, regulations and notifications. -",
+            "physical_page": 390
+        },
+        {
+            "level": 4,
+            "title": "Section 25. Removal of difficulties.-",
+            "physical_page": 391
+        },
+        {
+            "level": 1,
+            "title": "6-IGST Rules",
+            "physical_page": 392
+        },
+        {
+            "level": 2,
+            "title": "THE Integrated goods and services tax rules, 2017",
+            "physical_page": 394
+        },
+        {
+            "level": 3,
+            "title": "Rule 1. Short title and commencement.",
+            "physical_page": 394
+        },
+        {
+            "level": 3,
+            "title": "Rule 2. Application of Central Goods and Services Tax Rules.",
+            "physical_page": 394
+        },
+        {
+            "level": 3,
+            "title": "0F [Rule 3.",
+            "physical_page": 394
+        },
+        {
+            "level": 3,
+            "title": "2F [Rule 4.",
+            "physical_page": 400
+        },
+        {
+            "level": 3,
+            "title": "3F [Rule 5.",
+            "physical_page": 401
+        },
+        {
+            "level": 3,
+            "title": "4F [Rule 6.",
+            "physical_page": 401
+        },
+        {
+            "level": 3,
+            "title": "5F [Rule 7.",
+            "physical_page": 402
+        },
+        {
+            "level": 3,
+            "title": "6F [Rule 8.",
+            "physical_page": 403
+        },
+        {
+            "level": 3,
+            "title": "7F [Rule 9.",
+            "physical_page": 403
+        },
+        {
+            "level": 1,
+            "title": "7-UTGST Act",
+            "physical_page": 404
+        },
+        {
+            "level": 2,
+            "title": "THE UNION TERRITORY GOODS AND SERVICES TAX ACT, 2017",
+            "physical_page": 406
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER I: PRELIMINARY",
+            "physical_page": 406
+        },
+        {
+            "level": 4,
+            "title": "Section 1. Short title, extent and commencement.",
+            "physical_page": 406
+        },
+        {
+            "level": 4,
+            "title": "Section 2. Definitions.",
+            "physical_page": 406
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER II : Administration",
+            "physical_page": 408
+        },
+        {
+            "level": 4,
+            "title": "Section 3. Officers under this Act.",
+            "physical_page": 408
+        },
+        {
+            "level": 4,
+            "title": "Section 4. Authorisation of officers.",
+            "physical_page": 408
+        },
+        {
+            "level": 4,
+            "title": "Section 5. Powers of officers",
+            "physical_page": 408
+        },
+        {
+            "level": 4,
+            "title": "Section 6. Authorisation of officers of central tax as proper officer in certain circumstances.",
+            "physical_page": 408
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER III : Levy And Collection Of Tax",
+            "physical_page": 409
+        },
+        {
+            "level": 4,
+            "title": "Section 7. Levy and collection.",
+            "physical_page": 409
+        },
+        {
+            "level": 4,
+            "title": "Section 8. Power to grant exemption from tax.",
+            "physical_page": 410
+        },
+        {
+            "level": 4,
+            "title": "4F [Section 8A. Power not to recover Goods and Services Tax not levied or short-levied as a result of general practice",
+            "physical_page": 410
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IV : Payment Of Tax",
+            "physical_page": 411
+        },
+        {
+            "level": 4,
+            "title": "Section 9. Payment of tax.",
+            "physical_page": 411
+        },
+        {
+            "level": 4,
+            "title": "6F [Section 9A. Utilisation of input tax credit.",
+            "physical_page": 411
+        },
+        {
+            "level": 4,
+            "title": "7F [Section 9B. Order of utilisation of input tax credit.",
+            "physical_page": 411
+        },
+        {
+            "level": 4,
+            "title": "Section 10. Transfer of input tax credit.",
+            "physical_page": 411
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER V : Inspection, Search, Seizure And Arrest",
+            "physical_page": 412
+        },
+        {
+            "level": 4,
+            "title": "Section 11. Officers required to assist proper officers.",
+            "physical_page": 412
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VI : Demands And Recovery",
+            "physical_page": 413
+        },
+        {
+            "level": 4,
+            "title": "Section 12. Tax wrongfully collected and paid to Central Government or Union territory Government.",
+            "physical_page": 413
+        },
+        {
+            "level": 4,
+            "title": "Section 13. Recovery of tax.",
+            "physical_page": 413
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VII : Advance Ruling",
+            "physical_page": 414
+        },
+        {
+            "level": 4,
+            "title": "Section 14. Definitions.",
+            "physical_page": 414
+        },
+        {
+            "level": 4,
+            "title": "Section 15. Constitution of Authority for Advance Ruling.",
+            "physical_page": 414
+        },
+        {
+            "level": 4,
+            "title": "Section 16. Constitution of Appellate Authority for Advance Ruling.",
+            "physical_page": 414
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER VIII : Transitional Provisions",
+            "physical_page": 415
+        },
+        {
+            "level": 4,
+            "title": "Section 17. Migration of existing tax payers.",
+            "physical_page": 415
+        },
+        {
+            "level": 4,
+            "title": "Section 18. Transitional arrangements for input tax credit.",
+            "physical_page": 415
+        },
+        {
+            "level": 4,
+            "title": "Section 19. Transitional provisions relating to job work.",
+            "physical_page": 417
+        },
+        {
+            "level": 4,
+            "title": "Section 20. Miscellaneous transitional provisions.",
+            "physical_page": 418
+        },
+        {
+            "level": 3,
+            "title": "CHAPTER IX : Miscellaneous",
+            "physical_page": 421
+        },
+        {
+            "level": 4,
+            "title": "Section 21. Application of provisions of Central Goods and Services Tax Act.",
+            "physical_page": 421
+        },
+        {
+            "level": 4,
+            "title": "Section 22. Power to make rules.",
+            "physical_page": 422
+        },
+        {
+            "level": 4,
+            "title": "Section 23. General power to make regulations.",
+            "physical_page": 422
+        },
+        {
+            "level": 4,
+            "title": "Section 24. Laying of rules, regulations and notifications.",
+            "physical_page": 422
+        },
+        {
+            "level": 4,
+            "title": "Section 25. Power to issue instructions or directions",
+            "physical_page": 422
+        },
+        {
+            "level": 4,
+            "title": "Section 26. Removal of difficulties.",
+            "physical_page": 423
+        },
+        {
+            "level": 1,
+            "title": "8-GST (Compensation to States) Act, 2017",
+            "physical_page": 424
+        },
+        {
+            "level": 2,
+            "title": "THE GOODS AND SERVICES TAX (COMPENSATION TO STATES)",
+            "physical_page": 426
+        },
+        {
+            "level": 3,
+            "title": "The Goods And Services Tax (Compensation To States)  Act, 2017",
+            "physical_page": 426
+        },
+        {
+            "level": 4,
+            "title": "Section 1. Short title, extent and commencement.",
+            "physical_page": 426
+        },
+        {
+            "level": 4,
+            "title": "Section 2. Definitions.",
+            "physical_page": 426
+        },
+        {
+            "level": 4,
+            "title": "Section 3. Projected growth rate.",
+            "physical_page": 427
+        },
+        {
+            "level": 4,
+            "title": "Section 4. Base year.",
+            "physical_page": 427
+        },
+        {
+            "level": 4,
+            "title": "Section 5. Base year revenue.",
+            "physical_page": 427
+        },
+        {
+            "level": 4,
+            "title": "Section 6. Projected revenue for any year.",
+            "physical_page": 428
+        },
+        {
+            "level": 4,
+            "title": "Section 7. Calculation and release of compensation.",
+            "physical_page": 428
+        },
+        {
+            "level": 4,
+            "title": "Section 8. Levy and collection of cess.",
+            "physical_page": 430
+        },
+        {
+            "level": 4,
+            "title": "1F [Section 8A. Power not to recover cess not levied or short-levied as a result of general practice.",
+            "physical_page": 430
+        },
+        {
+            "level": 4,
+            "title": "Section 9. Returns, payments and refunds.",
+            "physical_page": 431
+        },
+        {
+            "level": 4,
+            "title": "Section 10. Crediting proceeds of cess to Fund.",
+            "physical_page": 431
+        },
+        {
+            "level": 4,
+            "title": "Section 11. Other provisions relating to cess.",
+            "physical_page": 432
+        },
+        {
+            "level": 4,
+            "title": "Section 12. Power to make rules.",
+            "physical_page": 432
+        },
+        {
+            "level": 4,
+            "title": "Section 13. Laying of rules before Parliament.",
+            "physical_page": 433
+        },
+        {
+            "level": 4,
+            "title": "Section 14. Power to remove difficulties.",
+            "physical_page": 433
+        },
+        {
+            "level": 4,
+            "title": "THE SCHEDULE",
+            "physical_page": 434
+        },
+        {
+            "level": 1,
+            "title": "9-Constitution 101 Amendment Act, 2016",
+            "physical_page": 436
+        },
+        {
+            "level": 2,
+            "title": "THE Constitution (One Hundred and First Amendment)  Act, 2016",
+            "physical_page": 436
+        },
+        {
+            "level": 1,
+            "title": "Blank Page",
+            "physical_page": 181
+        }
+    ]
+}

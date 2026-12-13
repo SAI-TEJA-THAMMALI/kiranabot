@@ -1,0 +1,562 @@
+{
+  "document_id": "CGST_ACT_2017",
+  "sections": [
+    {
+      "id": "CGST_ACT_2017:SECTION:16",
+      "parent_id": "CGST_ACT_2017:ACT",
+      "type": "SECTION",
+      "identifier": "16",
+      "title": "Eligibility and conditions for taking input tax credit.",
+      "text": "Eligibility and conditions for taking input tax credit.",
+      "source_pages": [
+        47,
+        48,
+        49
+      ],
+      "amendment_references": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "amendment_notes": [
+        {
+          "reference": "1",
+          "text": "1 Inserted vide sec 109 of The Finance Act, 2021 (No. 13 of 2021), notified through Notification No. 39/2021- CT dated 21.12.2021, w.e.f. 01.01.2022.",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "2",
+          "text": "2 Substituted vide sec 8 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), notified through Notification No.02/2019 dated 29.01.2019, w.e.f. 01.02.2019, prior to its substitution, it was read as:  \"Explanation.- For the purposes of this clause, it shall be deemed that the registered person has received the goods where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;\".",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "3",
+          "text": "3 Inserted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022.",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "4",
+          "text": "4 Substituted vide sec 8 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), This amendment was not notified, later omitted, see note 5 below] before it was read as, \"section 41\"",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "5",
+          "text": "5 Omitted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022, prior to its omission, it was read as: “or section 43A”.",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "6",
+          "text": "6 Substituted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023, Prior to its substitution, it was read as: \"added to his output tax liability, along with interest thereon\".",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "7",
+          "text": "7 Inserted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023.",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "8",
+          "text": "8 Substituted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022,  Prior to its substitution, it was read as: ''due date of furnishing of the return under section 39 for the month of September\".",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "9",
+          "text": "9 Omitted vide sec 120 of The Finance Act, 2020 (No. 12 of 2020), notified through Notification No. 92/2020 - CT dated 22.12.2020, w.e.f. 01.01.2021, prior to its omission, it was read as: \"invoice relating to such\".",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "10",
+          "text": "10 Inserted vide Order No. 02/2018 - The CGST (Second Removal of Difficulties) Order, 2018 dated 31.12.2018.",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "11",
+          "text": "11 Inserted vide the Finance (No. 2) Act, 2024, notified through Notification No. 17/2024 - CT dated 27.09.2024.",
+          "source_pages": [
+            48
+          ]
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "CGST_ACT_2017:ACT",
+      "parent_id": null,
+      "type": "ACT",
+      "identifier": "CGST_ACT_2017",
+      "title": "Central Goods and Services Tax Act, 2017",
+      "text": "Central Goods and Services Tax Act, 2017",
+      "source_pages": [
+        47,
+        48,
+        49
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16",
+      "parent_id": "CGST_ACT_2017:ACT",
+      "type": "SECTION",
+      "identifier": "16",
+      "title": "Eligibility and conditions for taking input tax credit.",
+      "text": "Eligibility and conditions for taking input tax credit.",
+      "source_pages": [
+        47,
+        48,
+        49
+      ],
+      "amendment_references": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "amendment_notes": [
+        {
+          "reference": "1",
+          "text": "1 Inserted vide sec 109 of The Finance Act, 2021 (No. 13 of 2021), notified through Notification No. 39/2021- CT dated 21.12.2021, w.e.f. 01.01.2022.",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "2",
+          "text": "2 Substituted vide sec 8 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), notified through Notification No.02/2019 dated 29.01.2019, w.e.f. 01.02.2019, prior to its substitution, it was read as:  \"Explanation.- For the purposes of this clause, it shall be deemed that the registered person has received the goods where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;\".",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "3",
+          "text": "3 Inserted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022.",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "4",
+          "text": "4 Substituted vide sec 8 of The CGST (Amendment) Act, 2018 (No. 31 of 2018), This amendment was not notified, later omitted, see note 5 below] before it was read as, \"section 41\"",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "5",
+          "text": "5 Omitted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022, prior to its omission, it was read as: “or section 43A”.",
+          "source_pages": [
+            47
+          ]
+        },
+        {
+          "reference": "6",
+          "text": "6 Substituted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023, Prior to its substitution, it was read as: \"added to his output tax liability, along with interest thereon\".",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "7",
+          "text": "7 Inserted vide The Finance Act, 2023 dated 31.03.2023, notified through Notification No. 28/2023 – CT dated 31.07.2023, w.e.f. 01.10.2023.",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "8",
+          "text": "8 Substituted vide sec 100 of The Finance Act, 2022 (No. 6 of 2022), notified through Notification No. 18/2022 – CT dated 28.09.2022, w.e.f. 01.10.2022,  Prior to its substitution, it was read as: ''due date of furnishing of the return under section 39 for the month of September\".",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "9",
+          "text": "9 Omitted vide sec 120 of The Finance Act, 2020 (No. 12 of 2020), notified through Notification No. 92/2020 - CT dated 22.12.2020, w.e.f. 01.01.2021, prior to its omission, it was read as: \"invoice relating to such\".",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "10",
+          "text": "10 Inserted vide Order No. 02/2018 - The CGST (Second Removal of Difficulties) Order, 2018 dated 31.12.2018.",
+          "source_pages": [
+            48
+          ]
+        },
+        {
+          "reference": "11",
+          "text": "11 Inserted vide the Finance (No. 2) Act, 2024, notified through Notification No. 17/2024 - CT dated 27.09.2024.",
+          "source_pages": [
+            48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:1",
+      "parent_id": "CGST_ACT_2017:SECTION:16",
+      "type": "SUBSECTION",
+      "identifier": "1",
+      "title": "",
+      "text": "Every registered person shall, subject to such conditions and restrictions as may be prescribed and in the manner specified in section 49, be entitled to take credit of input tax charged on any supply of goods or services or both to him which are used or intended to be used in the course or furtherance of his business and the said amount shall be credited to the electronic credit ledger of such person.",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "parent_id": "CGST_ACT_2017:SECTION:16",
+      "type": "SUBSECTION",
+      "identifier": "2",
+      "title": "",
+      "text": "Notwithstanding anything contained in this section, no registered person shall be entitled to the credit of any input tax in respect of any supply of goods or services or both to him unless,-",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:a",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "CLAUSE",
+      "identifier": "a",
+      "title": "",
+      "text": "he is in possession of a tax invoice or debit note issued by a supplier registered under this Act, or such other tax paying documents as may be prescribed;",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:aa",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "CLAUSE",
+      "identifier": "aa",
+      "title": "",
+      "text": "the details of the invoice or debit note referred to in clause (a) has been furnished by the supplier in the statement of outward supplies and such details have been communicated to the recipient of such invoice or debit note in the manner specified under section 37;]",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "CLAUSE",
+      "identifier": "b",
+      "title": "",
+      "text": "he has received the goods or services or both.",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b",
+      "type": "EXPLANATION",
+      "identifier": "Explanation",
+      "title": "",
+      "text": "For the purposes of this clause, it shall be deemed that the registered person has received the goods or, as the case may be, services-",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:i",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+      "type": "SUBCLAUSE",
+      "identifier": "i",
+      "title": "",
+      "text": "where the goods are delivered by the supplier to a recipient or any other person on the direction of such registered person, whether acting as an agent or otherwise, before or during movement of goods, either by way of transfer of documents of title to goods or otherwise;",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:ii",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+      "type": "SUBCLAUSE",
+      "identifier": "ii",
+      "title": "",
+      "text": "where the services are provided by the supplier to any person on the direction of and on account of such registered person;]",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:ba",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "CLAUSE",
+      "identifier": "ba",
+      "title": "",
+      "text": "the details of input tax credit in respect of the said supply communicated to such registered person under section 38 has not been restricted;]",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:c",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "CLAUSE",
+      "identifier": "c",
+      "title": "",
+      "text": "subject to the provisions of 4[section 41 5[***]], the tax charged in respect of such supply has been actually paid to the Government, either in cash or through utilisation of input tax credit admissible in respect of the said supply; and",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "CLAUSE",
+      "identifier": "d",
+      "title": "",
+      "text": "he has furnished the return under section 39:",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-that",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "type": "PROVISO",
+      "identifier": "Provided that",
+      "title": "",
+      "text": "where the goods against an invoice are received in lots or instalments, the registered person shall be entitled to take credit upon receipt of the last lot or instalment:",
+      "source_pages": [
+        47
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-further-that",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "type": "PROVISO",
+      "identifier": "Provided further that",
+      "title": "",
+      "text": "where a recipient fails to pay to the supplier of goods or services or both, other than the supplies on which tax is payable on reverse charge basis, the amount towards the value of supply along with tax payable thereon within a period of one hundred and eighty days from the date of issue of invoice by the supplier, an amount equal to the input tax credit availed by the recipient shall be 6[paid by him along with interest payable under section 50], in such manner as may be prescribed:",
+      "source_pages": [
+        48
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-also-that",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "type": "PROVISO",
+      "identifier": "Provided also that",
+      "title": "",
+      "text": "the recipient shall be entitled to avail of the credit of input tax on payment made by him 7[to the supplier] of the amount towards the value of supply of goods or services or both along with tax payable thereon.",
+      "source_pages": [
+        48
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:3",
+      "parent_id": "CGST_ACT_2017:SECTION:16",
+      "type": "SUBSECTION",
+      "identifier": "3",
+      "title": "",
+      "text": "Where the registered person has claimed depreciation on the tax component of the cost of 1961), the input tax credit on the said tax component shall not be allowed.",
+      "source_pages": [
+        48
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:4",
+      "parent_id": "CGST_ACT_2017:SECTION:16",
+      "type": "SUBSECTION",
+      "identifier": "4",
+      "title": "",
+      "text": "A registered person shall not be entitled to take input tax credit in respect of any invoice or debit note for supply of goods or services or both after the 8[thirtieth day of November] following the end of financial year to which such invoice or 9[****] debit note pertains or furnishing of the relevant annual return, whichever is earlier. 10[Provided that the registered person shall be entitled to take input tax credit after the due date of furnishing of the return under section 39 for the month of September, 2018 till the due date of furnishing of the return under the said section for the month of March, 2019 in respect of any invoice or invoice relating to such debit note for supply of goods or services or both made during the financial year 2017-18, the details of which have been uploaded by the supplier under sub- section (1) of section 37 till the due date for furnishing the details under sub-section (1) of said section for the month of March, 2019.]",
+      "source_pages": [
+        48
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:5",
+      "parent_id": "CGST_ACT_2017:SECTION:16",
+      "type": "SUBSECTION",
+      "identifier": "5",
+      "title": "",
+      "text": "Notwithstanding anything contained in sub-section (4), in respect of an invoice or debit note for supply of goods or services or both pertaining to the Financial Years 2017- 18, 2018-19, 2019- 20 and 2020-21, the registered person shall be entitled to take input tax credit in any return under",
+      "source_pages": [
+        48
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6",
+      "parent_id": "CGST_ACT_2017:SECTION:16",
+      "type": "SUBSECTION",
+      "identifier": "6",
+      "title": "",
+      "text": "Where registration of a registered person is cancelled under section 29 and subsequently the cancellation of registration is revoked by any order, either under section 30 or pursuant to any order made by the Appellate Authority or the Appellate Tribunal or court and where availment of input tax credit in respect of an invoice or debit note was not restricted under sub-section (4) on the date of order of cancellation of registration, the said person shall be entitled to take the input tax credit in respect of such invoice or debit note for supply of goods or services or both, in a return under section 39,––",
+      "source_pages": [
+        48
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6/CLAUSE:i",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6",
+      "type": "CLAUSE",
+      "identifier": "i",
+      "title": "",
+      "text": "filed upto thirtieth day of November following the financial year to which such invoice or debit note pertains or furnishing of the relevant annual return, whichever is earlier; or",
+      "source_pages": [
+        49
+      ]
+    },
+    {
+      "id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6/CLAUSE:i/SUBCLAUSE:ii",
+      "parent_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6/CLAUSE:i",
+      "type": "SUBCLAUSE",
+      "identifier": "ii",
+      "title": "",
+      "text": "for the period from the date of cancellation of registration or the effective date of cancellation of registration, as the case may be, till the date of order of revocation of cancellation of registration, where such return is filed within thirty days from the date of order of revocation of cancellation of registration, whichever is later.]",
+      "source_pages": [
+        49
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "source_id": "CGST_ACT_2017:ACT",
+      "target_id": "CGST_ACT_2017:SECTION:16",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:1",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:a",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:aa",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:i",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:b/EXPLANATION:explanation/SUBCLAUSE:ii",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:ba",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:c",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-that",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-further-that",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:2/CLAUSE:d/PROVISO:provided-also-that",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:3",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:4",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:5",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6/CLAUSE:i",
+      "type": "HAS_CHILD"
+    },
+    {
+      "source_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6/CLAUSE:i",
+      "target_id": "CGST_ACT_2017:SECTION:16/SUBSECTION:6/CLAUSE:i/SUBCLAUSE:ii",
+      "type": "HAS_CHILD"
+    }
+  ],
+  "unclassified_text": [],
+  "validation": {
+    "errors": [],
+    "warnings": []
+  }
+}
